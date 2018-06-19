@@ -1,7 +1,3 @@
-<a id="btools-usage" style="width:0;height:0;margin:0;padding:0;">&zwnj;</a>
-
-# BTools Usage
-
 This is a document to help support the usage of BTools. 
 
 It is based on  [Issue #4 (Development use cases outline)](https://github.com/b3m2a1/mathematica-BTools/issues/4) . Updates are possible on request.
