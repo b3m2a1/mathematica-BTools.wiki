@@ -64,77 +64,8 @@ We can write content in the template notebook and use the bar on the top to gene
 
 The  [DocGen](https://github.com/b3m2a1/mathematica-BTools/blob/master/FrontEnd/StyleSheets/BTools/DocGen.nb)  stylesheet supports the DocGen package. It provides a toolbar for adding common templates, a hopefully simple-enough flow. Examples of a documentation template notebook can be found  [here](Notebook-DocGen.nb) .
 
-<a id="custom-symbol-page-example" style="width:0;height:0;margin:0;padding:0;">&zwnj;</a>
+<a id="examples" style="width:0;height:0;margin:0;padding:0;">&zwnj;</a>
 
-## Custom Symbol Page Example
+## Examples
 
-We'll build custom documentation for the function  ```PacletInstall``` :
-
-First we open a template for it:
-
-```mathematica
-temp=DocGen["SymbolPage", PacletInstall, Method->"Template"]//CreateDocument
-```
-
-![documentation-5778284418044881266](./img/documentation-5778284418044881266.png)
-
-Then we edit the call signatures to be a bit more helpful:
-
-![documentation-7961018109066995051](./img/documentation-7961018109066995051.png)
-
-(The differently styled cells are simply inline cells. They will be appropriately converted.)
-
-Next we can play with the details:
-
-![documentation-2608699212668213311](./img/documentation-2608699212668213311.png)
-
-Add some examples:
-
-![documentation-2921825495856490040](./img/documentation-2921825495856490040.png)
-
-Note the orange brackets—these indicate that we're making examples cells. If you use  the wrong cell style you can change it in the  ```"Insert Style"```  menu in the top bar. The In-and-Out labels on the left were changed using the  ```"Insert Object"```  menu.
-
-Finally we'll change the linked content on the bottom:
-
-![documentation-5334310472412684969](./img/documentation-5334310472412684969.png)
-
-And now we can build our page a few ways. The most basic is to just use the  ```"Generate"```  button in the top bar and select  ```"Ref Page"``` :
-
-![documentation-1316293891126157419](./img/documentation-1316293891126157419.png)
-
-If we want more control we can also generate it via the  ```DocGen```  function:
-
-```mathematica
-DocGen["SymbolPage", Evaluate@temp, CellContext->Notebook]
-```
-
-    (*Out:*)
-    
-![documentation-22969401790492181](./img/documentation-22969401790492181.png)
-
-This allows us to directly save this in a different location
-
-```mathematica
-DocGen["SymbolPage", Evaluate@temp, 
-  CellContext->Notebook,
-  Method->{"Save", Directory->$TemporaryDirectory}
-  ]
-```
-
-    (*Out:*)
-    
-    {{"/private/var/folders/9t/tqc70b7d61v753jkdbjkvd640000gp/T/ReferencePages/Symbols/PacletInstall.nb"}}
-
-And we can save without the path extension parts:
-
-```mathematica
-fil=
-  DocGen["SymbolPage", Evaluate@temp, 
-    CellContext->Notebook,
-    Method->{"Save", Directory->$TemporaryDirectory, Extension->False}
-    ][[1, 1]]
-```
-
-    (*Out:*)
-    
-    "/private/var/folders/9t/tqc70b7d61v753jkdbjkvd640000gp/T/PacletInstall.nb"
+For more examples, see the DocumentationExamples pages
