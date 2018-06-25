@@ -3,6 +3,7 @@
 - [Basic Usage](BasicUsage)
 - [Paclets](Paclets)
 - [Documentation](Documentation)
+  - [Basics](DocBasics)
   - [Symbol](SymbolPage)
   - [Guide](GuidePage)
   - [Tutorial](TutorialPage)
