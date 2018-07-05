@@ -9,6 +9,7 @@
   - [Tutorial](TutorialPage)
 - [Front End](FrontEnd)
 - [External](External)
+  - [GitHub](GitHub)
 - Example Notebooks
   - [Code Package Notebook](Notebook-CodePackage.nb)
   - [Doc Gen Notebook](Notebook-DocGen.nb)
