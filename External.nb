@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       158,          7]
-NotebookDataLength[    166979,       2885]
-NotebookOptionsPosition[    164577,       2839]
-NotebookOutlinePosition[    165005,       2856]
-CellTagsIndexPosition[    164962,       2853]
+NotebookDataLength[    167658,       2900]
+NotebookOptionsPosition[    165144,       2853]
+NotebookOutlinePosition[    165572,       2870]
+CellTagsIndexPosition[    165529,       2867]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -757,21 +757,22 @@ c667e8c1369c"]
 }, Open  ]],
 
 Cell["Delete the repo", "Text",
- CellChangeTimes->{{3.728190196750952*^9, 
-  3.728190201285533*^9}},ExpressionUUID->"3aec4b8b-25b8-48ce-8454-\
+ CellChangeTimes->{{3.728190196750952*^9, 3.728190201285533*^9}, {
+  3.739748963192328*^9, 3.7397489743580647`*^9}, {3.7397492220630903`*^9, 
+  3.7397492237972918`*^9}},ExpressionUUID->"3aec4b8b-25b8-48ce-8454-\
 9e96640a61f0"],
 
 Cell[CellGroupData[{
 
 Cell[BoxData[{"mathematica", "\n", 
  RowBox[{"GitHub", "[", 
-  RowBox[{"\"\<Delete\>\"", ",", " ", "\"\<test-repo\>\"", ",", "\n", "\t", 
-   RowBox[{"\"\<GitHubImport\>\"", "\[Rule]", "False"}]}], "\n", "\t", 
+  RowBox[{"\"\<Delete\>\"", ",", " ", "\"\<test-repo\>\""}], 
   "]"}]}], "FencedCode",
  CellChangeTimes->{{3.7281880228016768`*^9, 3.728188025511334*^9}, {
   3.7281880935405912`*^9, 3.7281881200280943`*^9}, {3.728188152473405*^9, 
-  3.7281881532087193`*^9}, {3.728190207051043*^9, 
-  3.728190238745852*^9}},ExpressionUUID->"61d7b79c-840a-4fda-9df1-\
+  3.7281881532087193`*^9}, {3.728190207051043*^9, 3.728190238745852*^9}, {
+  3.739748969727215*^9, 
+  3.7397489702945766`*^9}},ExpressionUUID->"61d7b79c-840a-4fda-9df1-\
 450072db3e37"],
 
 Cell[BoxData[
@@ -889,7 +890,20 @@ Cell[BoxData[
  CellChangeTimes->{{3.728190222272094*^9, 
   3.728190222288003*^9}},ExpressionUUID->"378d1e40-03c4-4192-b68e-\
 93ac4b946f04"]
-}, Open  ]]
+}, Open  ]],
+
+Cell[TextData[{
+ "More info on working with GitHub can be found on its ",
+ ButtonBox["example page",
+  BaseStyle->"Hyperlink",
+  ButtonData->{
+    URL["https://github.com/b3m2a1/mathematica-BTools/wiki/GitHub"], None},
+  ButtonNote->"https://github.com/b3m2a1/mathematica-BTools/wiki/GitHub"]
+}], "Text",
+ CellChangeTimes->{{3.739749000525591*^9, 3.739749045987142*^9}, {
+  3.7397491862006693`*^9, 
+  3.739749186205649*^9}},ExpressionUUID->"ad962f5f-7e05-4d2e-ae40-\
+3e5036f26d91"]
 }, Open  ]],
 
 Cell[CellGroupData[{
@@ -920,7 +934,7 @@ Cell[BoxData[
     RowBox[{"{", 
      RowBox[{
      "BTools`Web`$WebSiteDirectory", ",", " ", "\"\<tutorial\>\"", ",", " ", 
-      "\"\<output\>\""}], "}"}]}], "]"}], ";"}]], "Input",
+      "\"\<output\>\""}], "}"}]}], "]"}], ";"}]], "MathematicaLanguageCode",
  CellChangeTimes->{{3.7281903690373707`*^9, 
   3.728190460130591*^9}},ExpressionUUID->"8e254f0e-3579-4c77-9888-\
 42033e6c0c65"],
@@ -2838,7 +2852,7 @@ RERERERERERERERERERERERERERERERERERERET/nP4/MsPMOQ==
 }, Open  ]]
 },
 WindowSize->{808, 755},
-WindowMargins->{{Automatic, 164}, {16, Automatic}},
+WindowMargins->{{167, Automatic}, {47, Automatic}},
 FrontEndVersion->"11.3 for Mac OS X x86 (32-bit, 64-bit Kernel) (March 5, \
 2018)",
 StyleDefinitions->FrontEnd`FileName[{"BTools"}, "MarkdownNotebook.nb", 
@@ -2874,17 +2888,18 @@ Cell[CellGroupData[{
 Cell[40399, 733, 887, 16, 94, "FencedCode",ExpressionUUID->"ecfd1566-b339-49a1-bc4f-9beee068d76f"],
 Cell[41289, 751, 229, 4, 34, "Output",ExpressionUUID->"625327a0-99e5-481a-8bd2-c667e8c1369c"]
 }, Open  ]],
-Cell[41533, 758, 157, 3, 35, "Text",ExpressionUUID->"3aec4b8b-25b8-48ce-8454-9e96640a61f0"],
+Cell[41533, 758, 258, 4, 35, "Text",ExpressionUUID->"3aec4b8b-25b8-48ce-8454-9e96640a61f0"],
 Cell[CellGroupData[{
-Cell[41715, 765, 512, 9, 94, "FencedCode",ExpressionUUID->"61d7b79c-840a-4fda-9df1-450072db3e37"],
-Cell[42230, 776, 5167, 114, 65, "Output",ExpressionUUID->"378d1e40-03c4-4192-b68e-93ac4b946f04"]
-}, Open  ]]
+Cell[41816, 766, 476, 9, 56, "FencedCode",ExpressionUUID->"61d7b79c-840a-4fda-9df1-450072db3e37"],
+Cell[42295, 777, 5167, 114, 65, "Output",ExpressionUUID->"378d1e40-03c4-4192-b68e-93ac4b946f04"]
+}, Open  ]],
+Cell[47477, 894, 481, 11, 35, "Text",ExpressionUUID->"ad962f5f-7e05-4d2e-ae40-3e5036f26d91"]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[47446, 896, 171, 3, 41, "Subsection",ExpressionUUID->"ecc48c4d-7eac-4b77-8afb-55601dac5a54"],
-Cell[47620, 901, 469, 12, 35, "Text",ExpressionUUID->"7afaa7ff-2119-43a6-9aae-938919f182a7"],
-Cell[48092, 915, 391, 10, 30, "Input",ExpressionUUID->"8e254f0e-3579-4c77-9888-42033e6c0c65"],
-Cell[48486, 927, 116063, 1908, 436, "Text",ExpressionUUID->"08531112-027d-4f79-b8ac-04c2a25947ff"]
+Cell[47995, 910, 171, 3, 41, "Subsection",ExpressionUUID->"ecc48c4d-7eac-4b77-8afb-55601dac5a54"],
+Cell[48169, 915, 469, 12, 35, "Text",ExpressionUUID->"7afaa7ff-2119-43a6-9aae-938919f182a7"],
+Cell[48641, 929, 409, 10, 36, "MathematicaLanguageCode",ExpressionUUID->"8e254f0e-3579-4c77-9888-42033e6c0c65"],
+Cell[49053, 941, 116063, 1908, 436, "Text",ExpressionUUID->"08531112-027d-4f79-b8ac-04c2a25947ff"]
 }, Open  ]]
 }, Open  ]]
 }

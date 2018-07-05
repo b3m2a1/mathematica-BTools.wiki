@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       158,          7]
-NotebookDataLength[    311245,       5722]
-NotebookOptionsPosition[    295087,       5445]
-NotebookOutlinePosition[    296832,       5494]
-CellTagsIndexPosition[    296789,       5491]
+NotebookDataLength[    312079,       5738]
+NotebookOptionsPosition[    295693,       5459]
+NotebookOutlinePosition[    297438,       5508]
+CellTagsIndexPosition[    297395,       5505]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -5327,6 +5327,13 @@ yellow.svg"," "},
   3.736657796900235*^9}},ExpressionUUID->"3d9d06ff-1cdd-4f2d-ae7f-\
 ac5f076154b4"],
 
+Cell[BoxData[
+ RowBox[{"<<", "BTools`External`"}]], "MathematicaLanguageCode",
+ CellChangeTimes->{{3.736643119280672*^9, 3.736643136751649*^9}, 
+   3.736647720456567*^9, 3.736648509157503*^9, {3.7397492711266937`*^9, 
+   3.73974927219704*^9}},ExpressionUUID->"76725128-d198-4ab0-9b2c-\
+5768bf47f805"],
+
 Cell[TextData[{
  "In the ",
  Cell[BoxData["Git"], "InlineInput",
@@ -5397,6 +5404,13 @@ yellow.svg"," "},
   3.736657773748122*^9, 3.7366578002117434`*^9}, {3.736657841892663*^9, 
   3.736657842914743*^9}},ExpressionUUID->"c6446c73-371a-4c75-aeab-\
 4411890ab663"],
+
+Cell[BoxData[
+ RowBox[{"<<", "BTools`External`"}]], "MathematicaLanguageCode",
+ CellChangeTimes->{{3.736643119280672*^9, 3.736643136751649*^9}, 
+   3.736647720456567*^9, 3.736648509157503*^9, {3.7397492711266937`*^9, 
+   3.73974927219704*^9}},ExpressionUUID->"a9a0aaf7-573c-4df7-848a-\
+ff16e19c5c1b"],
 
 Cell[TextData[{
  "Supported by the ",
@@ -5709,19 +5723,21 @@ Cell[288984, 5288, 1439, 21, 413, "Output",ExpressionUUID->"3d40afec-4f9f-4884-9
 }, Open  ]],
 Cell[CellGroupData[{
 Cell[290472, 5315, 438, 12, 42, "Subsubsection",ExpressionUUID->"3d9d06ff-1cdd-4f2d-ae7f-ac5f076154b4"],
-Cell[290913, 5329, 461, 13, 35, "Text",ExpressionUUID->"fdf0e2a0-ff74-4820-8a35-5472855545b2"],
+Cell[290913, 5329, 300, 5, 36, "MathematicaLanguageCode",ExpressionUUID->"76725128-d198-4ab0-9b2c-5768bf47f805"],
+Cell[291216, 5336, 461, 13, 35, "Text",ExpressionUUID->"fdf0e2a0-ff74-4820-8a35-5472855545b2"],
 Cell[CellGroupData[{
-Cell[291399, 5346, 328, 7, 36, "MathematicaLanguageCode",ExpressionUUID->"795740e4-b28c-4f92-af58-14059d28c0ba"],
-Cell[291730, 5355, 1359, 25, 119, "Output",ExpressionUUID->"4f4e590e-5018-469e-be4e-6b3b1e7e97d2"]
+Cell[291702, 5353, 328, 7, 36, "MathematicaLanguageCode",ExpressionUUID->"795740e4-b28c-4f92-af58-14059d28c0ba"],
+Cell[292033, 5362, 1359, 25, 119, "Output",ExpressionUUID->"4f4e590e-5018-469e-be4e-6b3b1e7e97d2"]
 }, Open  ]]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[293138, 5386, 494, 12, 42, "Subsubsection",ExpressionUUID->"c6446c73-371a-4c75-aeab-4411890ab663"],
-Cell[293635, 5400, 381, 9, 35, "Text",ExpressionUUID->"66002efa-955a-4c2e-b1c1-919fac7e58a8"],
-Cell[294019, 5411, 258, 6, 36, "MathematicaLanguageCode",ExpressionUUID->"f8b2c8e6-c09f-40b2-b533-02f8a9c04600"],
-Cell[294280, 5419, 254, 6, 36, "MathematicaLanguageCode",ExpressionUUID->"a01b7a44-7a3b-4707-a125-4d8c9fa339a6"],
-Cell[294537, 5427, 261, 6, 36, "MathematicaLanguageCode",ExpressionUUID->"8adda2f0-bb14-48f3-9891-4e96f19cc023"],
-Cell[294801, 5435, 258, 6, 36, "MathematicaLanguageCode",ExpressionUUID->"c778fcae-f0c7-4e22-9509-17da49173e04"]
+Cell[293441, 5393, 494, 12, 42, "Subsubsection",ExpressionUUID->"c6446c73-371a-4c75-aeab-4411890ab663"],
+Cell[293938, 5407, 300, 5, 36, "MathematicaLanguageCode",ExpressionUUID->"a9a0aaf7-573c-4df7-848a-ff16e19c5c1b"],
+Cell[294241, 5414, 381, 9, 35, "Text",ExpressionUUID->"66002efa-955a-4c2e-b1c1-919fac7e58a8"],
+Cell[294625, 5425, 258, 6, 36, "MathematicaLanguageCode",ExpressionUUID->"f8b2c8e6-c09f-40b2-b533-02f8a9c04600"],
+Cell[294886, 5433, 254, 6, 36, "MathematicaLanguageCode",ExpressionUUID->"a01b7a44-7a3b-4707-a125-4d8c9fa339a6"],
+Cell[295143, 5441, 261, 6, 36, "MathematicaLanguageCode",ExpressionUUID->"8adda2f0-bb14-48f3-9891-4e96f19cc023"],
+Cell[295407, 5449, 258, 6, 36, "MathematicaLanguageCode",ExpressionUUID->"c778fcae-f0c7-4e22-9509-17da49173e04"]
 }, Open  ]]
 }, Open  ]]
 }

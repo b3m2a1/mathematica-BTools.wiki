@@ -41,19 +41,23 @@ Clone the repo:
 Delete the repo
 
 ```mathematica
- GitHub["Delete", "test-repo",
-  "GitHubImport"->False
-  ]
+ GitHub["Delete", "test-repo"]
 ```
 
     (*Out:*)
     
 ![external-8696902593167440952](./img/external-8696902593167440952.png)
 
+More info on working with GitHub can be found on its  [example page](https://github.com/b3m2a1/mathematica-BTools/wiki/GitHub)
+
 <a id="working-with-python" style="width:0;height:0;margin:0;padding:0;">&zwnj;</a>
 
 ## Working with Python
 
 Start a  [SimpleHTTPServer](https://docs.python.org/2/library/simplehttpserver.html)  and open the landing page:
+
+```mathematica
+PySimpleServerOpen[FileNameJoin@{BTools`Web`$WebSiteDirectory, "tutorial", "output"}];
+```
 
 ![external-6843185186968722183](./img/external-6843185186968722183.png)

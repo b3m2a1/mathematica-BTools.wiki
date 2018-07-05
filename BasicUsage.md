@@ -364,6 +364,10 @@ AppGit["Commit", "BTools"]
 
 ### Git Tag  [![status](http://img.shields.io/badge/Status-Partial%20Implementation-yellow.svg)]( )
 
+```mathematica
+<<BTools`External`
+```
+
 In the  ```Git```  interface but not the  ```AppGit```  wrapper:
 
 ```mathematica
@@ -375,6 +379,10 @@ Git["Tag", "Options"]
     {"Annotate"->Automatic,"Sign"->Automatic,"LocalUser"->Automatic,"Force"->Automatic,"Delete"->Automatic,"Verify"->Automatic,"List"->Automatic,"Sort"->Automatic,"IgnoreCase"->Automatic,"Column"->Automatic,"Contains"->Automatic,"NoContains"->Automatic,"Merged"->Automatic,"NoMerged"->Automatic,"PointsAt"->Automatic,"Message"->Automatic,"File"->Automatic,"Cleanup"->Automatic,"CreateReflog"->Automatic}
 
 ### GitHub Releases  [![status](http://img.shields.io/badge/Status-Partial%20Implementation-yellow.svg)]( )
+
+```mathematica
+<<BTools`External`
+```
 
 Supported by the  ```GitHub```  interface in rudimentary fashion, but without any convenient wrapping:
 
