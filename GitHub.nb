@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       158,          7]
-NotebookDataLength[   1339202,      27249]
-NotebookOptionsPosition[   1330852,      27103]
-NotebookOutlinePosition[   1331280,      27120]
-CellTagsIndexPosition[   1331237,      27117]
+NotebookDataLength[   1385092,      28237]
+NotebookOptionsPosition[   1375557,      28073]
+NotebookOutlinePosition[   1375985,      28090]
+CellTagsIndexPosition[   1375942,      28087]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -56,18 +56,21 @@ Cell[BoxData[
 
 Cell[TextData[{
  "The main function here is ",
- Cell[BoxData["GitHub"], "InlineInput",
-  FormatType->"StandardForm",ExpressionUUID->
+ Cell[BoxData[
+ "GitHub"], "InlineInput",ExpressionUUID->
   "d96178b6-5237-49e4-9ce1-2fda4ca9c744"],
  ", which is a general purpose wrapper encapsulating everything to do with \
 the ",
- Cell[BoxData["GitHub"], "InlineInput",
-  FormatType->"StandardForm",ExpressionUUID->
-  "164d96b6-9f70-4f43-9f5a-75e2acbecda8"],
- " API."
+ ButtonBox["github API",
+  BaseStyle->"Hyperlink",
+  ButtonData->{
+    URL["https://developer.github.com/v3/?"], None},
+  ButtonNote->"https://developer.github.com/v3/?"],
+ "."
 }], "Text",
- CellChangeTimes->{{3.739749352178871*^9, 
-  3.739749382888711*^9}},ExpressionUUID->"99d02f82-5652-423c-8939-\
+ CellChangeTimes->{{3.739749352178871*^9, 3.739749382888711*^9}, {
+  3.739894715562912*^9, 
+  3.739894731226054*^9}},ExpressionUUID->"99d02f82-5652-423c-8939-\
 d30c5c1bc257"],
 
 Cell[CellGroupData[{
@@ -127,32 +130,32 @@ Cell[TextData[{
 a26fd4c1a80c"],
 
 Cell[TextData[{
- Cell[BoxData["\"\<ResultJSON\>\""], "InlineInput",
-  FormatType->"StandardForm",ExpressionUUID->
+ Cell[BoxData[
+ "\"\<ResultJSON\>\""], "InlineInput",ExpressionUUID->
   "e0b086a8-a234-40b6-9f5e-5174ae68f9c2"],
  " \[LongDash] the result imported as ",
- Cell[BoxData["\"\<RawJSON\>\""], "InlineInput",
-  FormatType->"StandardForm",ExpressionUUID->
+ Cell[BoxData[
+ "\"\<JSON\>\""], "InlineInput",ExpressionUUID->
   "a91e5837-f075-4448-a329-77203d9b5bc7"]
 }], "Item",
  CellChangeTimes->{{3.739751073649117*^9, 3.739751116740573*^9}, {
-  3.73975116875987*^9, 
-  3.739751180613962*^9}},ExpressionUUID->"1dbf8c48-6f99-41fd-a4da-\
+  3.73975116875987*^9, 3.739751180613962*^9}, {3.739894684280342*^9, 
+  3.739894701418541*^9}},ExpressionUUID->"1dbf8c48-6f99-41fd-a4da-\
 6588ef6697cf"],
 
 Cell[TextData[{
- Cell[BoxData["\"\<ImportedResult\>\""], "InlineInput",
-  FormatType->"StandardForm",ExpressionUUID->
+ Cell[BoxData[
+ "\"\<ImportedResult\>\""], "InlineInput",ExpressionUUID->
   "dda0c41b-9549-4306-99d6-e0870c44e801"],
- " \[LongDash] the JSON result imported as an ",
- Cell[BoxData["Association"], "InlineInput",
-  FormatType->"StandardForm",ExpressionUUID->
+ " \[LongDash] the JSON result imported as formatted ",
+ Cell[BoxData[
+ "Association"], "InlineInput",ExpressionUUID->
   "8d2b1494-3209-4688-a4d1-bde0b7a90c53"],
  ". This is default return format."
 }], "Item",
  CellChangeTimes->{{3.739751073649117*^9, 3.7397511184739723`*^9}, {
-  3.739751220924429*^9, 
-  3.739751259191265*^9}},ExpressionUUID->"ab03dc40-3601-44dc-9e7f-\
+  3.739751220924429*^9, 3.739751259191265*^9}, {3.739894690986532*^9, 
+  3.739894692610783*^9}},ExpressionUUID->"ab03dc40-3601-44dc-9e7f-\
 5c5ef8996f18"],
 
 Cell[TextData[{
@@ -278,62 +281,133 @@ Cell[BoxData[
   "]"}]], "MathematicaLanguageCode",
  CellChangeTimes->{{3.739752456315555*^9, 3.7397525201466017`*^9}, {
   3.739752615781859*^9, 3.73975262634792*^9}},
- CellLabel->
-  "In[1362]:=",ExpressionUUID->"22c82b27-33a3-4174-b511-09258e80cb19"],
+ CellLabel->"In[17]:=",ExpressionUUID->"22c82b27-33a3-4174-b511-09258e80cb19"],
 
 Cell[BoxData[
- RowBox[{"{", 
-  RowBox[{"\<\"Actionscript\"\>", ",", "\<\"Ada\"\>", ",", "\<\"Agda\"\>", 
-   ",", "\<\"Android\"\>", ",", "\<\"AppEngine\"\>", 
-   ",", "\<\"AppceleratorTitanium\"\>", ",", "\<\"ArchLinuxPackages\"\>", 
-   ",", "\<\"Autotools\"\>", ",", "\<\"C\"\>", ",", "\<\"C++\"\>", 
-   ",", "\<\"CFWheels\"\>", ",", "\<\"CMake\"\>", ",", "\<\"CUDA\"\>", 
-   ",", "\<\"CakePHP\"\>", ",", "\<\"ChefCookbook\"\>", 
-   ",", "\<\"Clojure\"\>", ",", "\<\"CodeIgniter\"\>", 
-   ",", "\<\"CommonLisp\"\>", ",", "\<\"Composer\"\>", 
-   ",", "\<\"Concrete5\"\>", ",", "\<\"Coq\"\>", ",", "\<\"CraftCMS\"\>", 
-   ",", "\<\"D\"\>", ",", "\<\"DM\"\>", ",", "\<\"Dart\"\>", 
-   ",", "\<\"Delphi\"\>", ",", "\<\"Drupal\"\>", ",", "\<\"EPiServer\"\>", 
-   ",", "\<\"Eagle\"\>", ",", "\<\"Elisp\"\>", ",", "\<\"Elixir\"\>", 
-   ",", "\<\"Elm\"\>", ",", "\<\"Erlang\"\>", ",", "\<\"ExpressionEngine\"\>",
-    ",", "\<\"ExtJs\"\>", ",", "\<\"Fancy\"\>", ",", "\<\"Finale\"\>", 
-   ",", "\<\"ForceDotCom\"\>", ",", "\<\"Fortran\"\>", ",", "\<\"FuelPHP\"\>",
-    ",", "\<\"GWT\"\>", ",", "\<\"GitBook\"\>", ",", "\<\"Go\"\>", 
-   ",", "\<\"Godot\"\>", ",", "\<\"Gradle\"\>", ",", "\<\"Grails\"\>", 
-   ",", "\<\"Haskell\"\>", ",", "\<\"IGORPro\"\>", ",", "\<\"Idris\"\>", 
-   ",", "\<\"Java\"\>", ",", "\<\"Jboss\"\>", ",", "\<\"Jekyll\"\>", 
-   ",", "\<\"Joomla\"\>", ",", "\<\"Julia\"\>", ",", "\<\"KiCAD\"\>", 
-   ",", "\<\"Kohana\"\>", ",", "\<\"Kotlin\"\>", ",", "\<\"LabVIEW\"\>", 
-   ",", "\<\"Laravel\"\>", ",", "\<\"Leiningen\"\>", 
-   ",", "\<\"LemonStand\"\>", ",", "\<\"Lilypond\"\>", ",", "\<\"Lithium\"\>",
-    ",", "\<\"Lua\"\>", ",", "\<\"Magento\"\>", ",", "\<\"Maven\"\>", 
-   ",", "\<\"Mercury\"\>", ",", "\<\"MetaProgrammingSystem\"\>", 
-   ",", "\<\"Nim\"\>", ",", "\<\"Node\"\>", ",", "\<\"OCaml\"\>", 
-   ",", "\<\"Objective-C\"\>", ",", "\<\"Opa\"\>", ",", "\<\"OracleForms\"\>",
-    ",", "\<\"Packer\"\>", ",", "\<\"Perl\"\>", ",", "\<\"Phalcon\"\>", 
-   ",", "\<\"PlayFramework\"\>", ",", "\<\"Plone\"\>", 
-   ",", "\<\"Prestashop\"\>", ",", "\<\"Processing\"\>", 
-   ",", "\<\"PureScript\"\>", ",", "\<\"Python\"\>", ",", "\<\"Qooxdoo\"\>", 
-   ",", "\<\"Qt\"\>", ",", "\<\"R\"\>", ",", "\<\"ROS\"\>", 
-   ",", "\<\"Rails\"\>", ",", "\<\"RhodesRhomobile\"\>", ",", "\<\"Ruby\"\>", 
-   ",", "\<\"Rust\"\>", ",", "\<\"SCons\"\>", ",", "\<\"Sass\"\>", 
-   ",", "\<\"Scala\"\>", ",", "\<\"Scheme\"\>", ",", "\<\"Scrivener\"\>", 
-   ",", "\<\"Sdcc\"\>", ",", "\<\"SeamGen\"\>", ",", "\<\"SketchUp\"\>", 
-   ",", "\<\"Smalltalk\"\>", ",", "\<\"SugarCRM\"\>", ",", "\<\"Swift\"\>", 
-   ",", "\<\"Symfony\"\>", ",", "\<\"SymphonyCMS\"\>", ",", "\<\"TeX\"\>", 
-   ",", "\<\"Terraform\"\>", ",", "\<\"Textpattern\"\>", 
-   ",", "\<\"TurboGears2\"\>", ",", "\<\"Typo3\"\>", ",", "\<\"Umbraco\"\>", 
-   ",", "\<\"Unity\"\>", ",", "\<\"UnrealEngine\"\>", ",", "\<\"VVVV\"\>", 
-   ",", "\<\"VisualStudio\"\>", ",", "\<\"Waf\"\>", ",", "\<\"WordPress\"\>", 
-   ",", "\<\"Xojo\"\>", ",", "\<\"Yeoman\"\>", ",", "\<\"Yii\"\>", 
-   ",", "\<\"ZendFramework\"\>", ",", "\<\"Zephir\"\>", ",", "\<\"gcov\"\>", 
-   ",", "\<\"nanoc\"\>", ",", "\<\"opencart\"\>", ",", "\<\"stella\"\>"}], 
-  "}"}]], "Output",
+ RowBox[{"\[LeftAssociation]", 
+  RowBox[{
+   RowBox[{"\<\"StatusCode\"\>", "\[Rule]", "200"}], ",", 
+   RowBox[{"\<\"Content\"\>", "\[Rule]", 
+    RowBox[{"{", 
+     RowBox[{"\<\"Actionscript\"\>", ",", "\<\"Ada\"\>", ",", "\<\"Agda\"\>", 
+      ",", "\<\"Android\"\>", ",", "\<\"AppEngine\"\>", 
+      ",", "\<\"AppceleratorTitanium\"\>", ",", "\<\"ArchLinuxPackages\"\>", 
+      ",", "\<\"Autotools\"\>", ",", "\<\"C\"\>", ",", "\<\"C++\"\>", 
+      ",", "\<\"CFWheels\"\>", ",", "\<\"CMake\"\>", ",", "\<\"CUDA\"\>", 
+      ",", "\<\"CakePHP\"\>", ",", "\<\"ChefCookbook\"\>", 
+      ",", "\<\"Clojure\"\>", ",", "\<\"CodeIgniter\"\>", 
+      ",", "\<\"CommonLisp\"\>", ",", "\<\"Composer\"\>", 
+      ",", "\<\"Concrete5\"\>", ",", "\<\"Coq\"\>", ",", "\<\"CraftCMS\"\>", 
+      ",", "\<\"D\"\>", ",", "\<\"DM\"\>", ",", "\<\"Dart\"\>", 
+      ",", "\<\"Delphi\"\>", ",", "\<\"Drupal\"\>", ",", "\<\"EPiServer\"\>", 
+      ",", "\<\"Eagle\"\>", ",", "\<\"Elisp\"\>", ",", "\<\"Elixir\"\>", 
+      ",", "\<\"Elm\"\>", ",", "\<\"Erlang\"\>", 
+      ",", "\<\"ExpressionEngine\"\>", ",", "\<\"ExtJs\"\>", 
+      ",", "\<\"Fancy\"\>", ",", "\<\"Finale\"\>", ",", "\<\"ForceDotCom\"\>",
+       ",", "\<\"Fortran\"\>", ",", "\<\"FuelPHP\"\>", ",", "\<\"GWT\"\>", 
+      ",", "\<\"GitBook\"\>", ",", "\<\"Go\"\>", ",", "\<\"Godot\"\>", 
+      ",", "\<\"Gradle\"\>", ",", "\<\"Grails\"\>", ",", "\<\"Haskell\"\>", 
+      ",", "\<\"IGORPro\"\>", ",", "\<\"Idris\"\>", ",", "\<\"Java\"\>", 
+      ",", "\<\"Jboss\"\>", ",", "\<\"Jekyll\"\>", ",", "\<\"Joomla\"\>", 
+      ",", "\<\"Julia\"\>", ",", "\<\"KiCAD\"\>", ",", "\<\"Kohana\"\>", 
+      ",", "\<\"Kotlin\"\>", ",", "\<\"LabVIEW\"\>", ",", "\<\"Laravel\"\>", 
+      ",", "\<\"Leiningen\"\>", ",", "\<\"LemonStand\"\>", 
+      ",", "\<\"Lilypond\"\>", ",", "\<\"Lithium\"\>", ",", "\<\"Lua\"\>", 
+      ",", "\<\"Magento\"\>", ",", "\<\"Maven\"\>", ",", "\<\"Mercury\"\>", 
+      ",", "\<\"MetaProgrammingSystem\"\>", ",", "\<\"Nim\"\>", 
+      ",", "\<\"Node\"\>", ",", "\<\"OCaml\"\>", ",", "\<\"Objective-C\"\>", 
+      ",", "\<\"Opa\"\>", ",", "\<\"OracleForms\"\>", ",", "\<\"Packer\"\>", 
+      ",", "\<\"Perl\"\>", ",", "\<\"Phalcon\"\>", 
+      ",", "\<\"PlayFramework\"\>", ",", "\<\"Plone\"\>", 
+      ",", "\<\"Prestashop\"\>", ",", "\<\"Processing\"\>", 
+      ",", "\<\"PureScript\"\>", ",", "\<\"Python\"\>", 
+      ",", "\<\"Qooxdoo\"\>", ",", "\<\"Qt\"\>", ",", "\<\"R\"\>", 
+      ",", "\<\"ROS\"\>", ",", "\<\"Rails\"\>", 
+      ",", "\<\"RhodesRhomobile\"\>", ",", "\<\"Ruby\"\>", 
+      ",", "\<\"Rust\"\>", ",", "\<\"SCons\"\>", ",", "\<\"Sass\"\>", 
+      ",", "\<\"Scala\"\>", ",", "\<\"Scheme\"\>", ",", "\<\"Scrivener\"\>", 
+      ",", "\<\"Sdcc\"\>", ",", "\<\"SeamGen\"\>", ",", "\<\"SketchUp\"\>", 
+      ",", "\<\"Smalltalk\"\>", ",", "\<\"SugarCRM\"\>", ",", "\<\"Swift\"\>",
+       ",", "\<\"Symfony\"\>", ",", "\<\"SymphonyCMS\"\>", ",", "\<\"TeX\"\>",
+       ",", "\<\"Terraform\"\>", ",", "\<\"Textpattern\"\>", 
+      ",", "\<\"TurboGears2\"\>", ",", "\<\"Typo3\"\>", 
+      ",", "\<\"Umbraco\"\>", ",", "\<\"Unity\"\>", 
+      ",", "\<\"UnrealEngine\"\>", ",", "\<\"VVVV\"\>", 
+      ",", "\<\"VisualStudio\"\>", ",", "\<\"Waf\"\>", 
+      ",", "\<\"WordPress\"\>", ",", "\<\"Xojo\"\>", ",", "\<\"Yeoman\"\>", 
+      ",", "\<\"Yii\"\>", ",", "\<\"ZendFramework\"\>", ",", "\<\"Zephir\"\>",
+       ",", "\<\"gcov\"\>", ",", "\<\"nanoc\"\>", ",", "\<\"opencart\"\>", 
+      ",", "\<\"stella\"\>"}], "}"}]}]}], "\[RightAssociation]"}]], "Output",
  CellChangeTimes->{{3.7397525102887793`*^9, 3.739752520445438*^9}, 
-   3.739752555250518*^9, {3.7397526129276123`*^9, 3.739752626880191*^9}},
- CellLabel->
-  "Out[1362]=",ExpressionUUID->"1f42fc54-01e8-4349-b42e-cb2cc2afe95f"]
+   3.739752555250518*^9, {3.7397526129276123`*^9, 3.739752626880191*^9}, {
+   3.7398946508343*^9, 3.739894672414365*^9}},
+ CellLabel->"Out[17]=",ExpressionUUID->"c68fc275-4e09-4a49-b17f-8260351e588d"]
 }, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Authorization", "Subsubsection",
+ CellChangeTimes->{{3.739893468646069*^9, 
+  3.739893470412901*^9}},ExpressionUUID->"a3598dae-bdb3-4144-84c3-\
+c25f9635c409"],
+
+Cell[TextData[{
+ "The github API uses an ",
+ Cell[BoxData["\"\<Authorization\>\""], "InlineInput",
+  FormatType->"StandardForm",ExpressionUUID->
+  "dccf210b-af88-40f3-9247-8373ed3e0427"],
+ " header for authenticated requests. If you want to use the cached \
+authorization that the built-in methods use you can pass:"
+}], "Text",
+ CellChangeTimes->{{3.7398934741085*^9, 3.739893532886992*^9}, {
+  3.739893588920761*^9, 
+  3.739893589632719*^9}},ExpressionUUID->"ca13653e-a18e-43b6-a4cb-\
+f398b3b5f985"],
+
+Cell[BoxData[
+ RowBox[{"\"\<Authorization\>\"", "\[Rule]", 
+  RowBox[{"{", 
+   RowBox[{"Automatic", ",", " ", "Automatic"}], 
+   "}"}]}]], "MathematicaLanguageCode",
+ CellChangeTimes->{{3.739893535752097*^9, 
+  3.739893551713397*^9}},ExpressionUUID->"28e31612-4326-4833-a71b-\
+0858f2f5b30a"],
+
+Cell["\<\
+If you just want to pass your username and be prompted to enter your password \
+pass\
+\>", "Text",
+ CellChangeTimes->{{3.739893556919167*^9, 
+  3.739893573560072*^9}},ExpressionUUID->"3217c35e-123b-4cd7-b0f7-\
+636fea8718c1"],
+
+Cell[BoxData[
+ RowBox[{"\"\<Authorization\>\"", "\[Rule]", 
+  RowBox[{"{", 
+   RowBox[{"username", ",", " ", "Automatic"}], 
+   "}"}]}]], "MathematicaLanguageCode",
+ CellChangeTimes->{{3.739893535752097*^9, 
+  3.739893579016109*^9}},ExpressionUUID->"62e5dd28-41a5-48be-8ef1-\
+d9f78c3922f8"],
+
+Cell["\<\
+And finally if you want to pass your username and password directly you can \
+do that with\
+\>", "Text",
+ CellChangeTimes->{{3.73989358063975*^9, 
+  3.739893610024969*^9}},ExpressionUUID->"28fd0d87-2801-4f44-afa9-\
+dcfda89604dd"],
+
+Cell[BoxData[
+ RowBox[{"\"\<Authorization\>\"", "\[Rule]", 
+  RowBox[{"{", 
+   RowBox[{"username", ",", " ", "password"}], 
+   "}"}]}]], "MathematicaLanguageCode",
+ CellChangeTimes->{{3.739893535752097*^9, 3.739893579016109*^9}, {
+  3.739893614739449*^9, 
+  3.739893615633404*^9}},ExpressionUUID->"8ff3bf47-b2f5-4654-872a-\
+79ac028e0ba0"]
 }, Open  ]]
 }, Open  ]],
 
@@ -341,8 +415,8 @@ Cell[CellGroupData[{
 
 Cell["Repositories", "Subsection",
  CellChangeTimes->{{3.728190280876831*^9, 3.728190284011465*^9}, {
-  3.739749304435691*^9, 
-  3.7397493358510103`*^9}},ExpressionUUID->"6666a609-2288-4c0b-a0dc-\
+   3.739749304435691*^9, 3.7397493358510103`*^9}, 
+   3.739893612681197*^9},ExpressionUUID->"6666a609-2288-4c0b-a0dc-\
 291e94088653"],
 
 Cell[TextData[{
@@ -399,8 +473,9 @@ Cell[BoxData[
               Evaluator -> Automatic, Method -> "Preemptive"], 
              Alignment -> {Center, Center}, ImageSize -> 
              Dynamic[{
-               Automatic, 3.5 CurrentValue["FontCapHeight"]/
-                AbsoluteCurrentValue[Magnification]}]], 
+               Automatic, 
+                3.5 (CurrentValue["FontCapHeight"]/AbsoluteCurrentValue[
+                 Magnification])}]], 
             FrameBox[
              StyleBox["\"\[Checkmark]\"", 
               Directive[
@@ -441,8 +516,9 @@ Cell[BoxData[
               Evaluator -> Automatic, Method -> "Preemptive"], 
              Alignment -> {Center, Center}, ImageSize -> 
              Dynamic[{
-               Automatic, 3.5 CurrentValue["FontCapHeight"]/
-                AbsoluteCurrentValue[Magnification]}]], 
+               Automatic, 
+                3.5 (CurrentValue["FontCapHeight"]/AbsoluteCurrentValue[
+                 Magnification])}]], 
             FrameBox[
              StyleBox["\"\[Checkmark]\"", 
               Directive[
@@ -479,7 +555,8 @@ Cell[BoxData[
                     RowBox[{"\"Name\"", "\[Rule]", "\"BugTracker\""}], ",", 
                     
                     RowBox[{
-                    "\"FullName\"", "\[Rule]", "\"b3m2a1/BugTracker\""}], ",", 
+                    "\"FullName\"", "\[Rule]", "\"b3m2a1/BugTracker\""}], ",",
+                     
                     RowBox[{"\"Owner\"", "\[Rule]", 
                     RowBox[{"\[LeftAssociation]", 
                     RowBox[{
@@ -525,7 +602,6 @@ user}\""}, "URLArgument"], "]"}]}], ",",
 , "URLArgument"], "]"}]}], ",", 
                     RowBox[{"\"StarredURL\"", "\[Rule]", 
                     RowBox[{"URL", "[", 
-                    
                     TemplateBox[{
                     "\"https://api.github.com/users/b3m2a1/starred{/owner}{/\
 repo}\""}, "URLArgument"], "]"}]}], ",", 
@@ -620,7 +696,6 @@ events{/number}\""}, "URLArgument"], "]"}]}], ",",
 "}, "URLArgument"], "]"}]}], ",", 
                     RowBox[{"\"AssigneesURL\"", "\[Rule]", 
                     RowBox[{"URL", "[", 
-                    
                     TemplateBox[{
                     "\"https://api.github.com/repos/b3m2a1/BugTracker/\
 assignees{/user}\""}, "URLArgument"], "]"}]}], ",", 
@@ -668,7 +743,6 @@ trees{/sha}\""}, "URLArgument"], "]"}]}], ",",
 statuses/{sha}\""}, "URLArgument"], "]"}]}], ",", 
                     RowBox[{"\"LanguagesURL\"", "\[Rule]", 
                     RowBox[{"URL", "[", 
-                    
                     TemplateBox[{
                     "\"https://api.github.com/repos/b3m2a1/BugTracker/\
 languages\""}, "URLArgument"], "]"}]}], ",", 
@@ -716,7 +790,6 @@ commits{/sha}\""}, "URLArgument"], "]"}]}], ",",
 comments{/number}\""}, "URLArgument"], "]"}]}], ",", 
                     RowBox[{"\"IssueCommentURL\"", "\[Rule]", 
                     RowBox[{"URL", "[", 
-                    
                     TemplateBox[{
                     "\"https://api.github.com/repos/b3m2a1/BugTracker/issues/\
 comments{/number}\""}, "URLArgument"], "]"}]}], ",", 
@@ -764,7 +837,6 @@ number}\""}, "URLArgument"], "]"}]}], ",",
 number}\""}, "URLArgument"], "]"}]}], ",", 
                     RowBox[{"\"MilestonesURL\"", "\[Rule]", 
                     RowBox[{"URL", "[", 
-                    
                     TemplateBox[{
                     "\"https://api.github.com/repos/b3m2a1/BugTracker/\
 milestones{/number}\""}, "URLArgument"], "]"}]}], ",", 
@@ -936,6 +1008,7 @@ deployments\""}, "URLArgument"], "]"}]}], ",",
                     "URLArgument"], "]"}]}], ",", 
                     RowBox[{"\"HTMLURL\"", "\[Rule]", 
                     RowBox[{"URL", "[", 
+                    
                     TemplateBox[{"\"https://github.com/b3m2a1\""}, 
                     "URLArgument"], "]"}]}], ",", 
                     RowBox[{"\"FollowersURL\"", "\[Rule]", 
@@ -1032,7 +1105,6 @@ collaborators{/collaborator}\""}, "URLArgument"], "]"}]}], ",",
                     RowBox[{"URL", "[", 
                     
                     TemplateBox[{
-                    
                     "\"https://api.github.com/repos/b3m2a1/GitHubServer/teams\
 \""}, "URLArgument"], "]"}]}], ",", 
                     RowBox[{"\"HooksURL\"", "\[Rule]", 
@@ -1081,7 +1153,6 @@ blobs{/sha}\""}, "URLArgument"], "]"}]}], ",",
                     RowBox[{"URL", "[", 
                     
                     TemplateBox[{
-                    
                     "\"https://api.github.com/repos/b3m2a1/GitHubServer/git/\
 tags{/sha}\""}, "URLArgument"], "]"}]}], ",", 
                     RowBox[{"\"GitRefsURL\"", "\[Rule]", 
@@ -1128,6 +1199,7 @@ contributors\""}, "URLArgument"], "]"}]}], ",",
 subscribers\""}, "URLArgument"], "]"}]}], ",", 
                     RowBox[{"\"SubscriptionURL\"", "\[Rule]", 
                     RowBox[{"URL", "[", 
+                    
                     TemplateBox[{
                     "\"https://api.github.com/repos/b3m2a1/GitHubServer/\
 subscription\""}, "URLArgument"], "]"}]}], ",", 
@@ -1904,12 +1976,12 @@ AmhCode/collaborators{/collaborator}\""}, "URLArgument"], "]"}]}], ",",
 AmhCode/teams\""}, "URLArgument"], "]"}]}], ",", 
                     RowBox[{"\"HooksURL\"", "\[Rule]", 
                     RowBox[{"URL", "[", 
-                    
                     TemplateBox[{
                     "\"https://api.github.com/repos/b3m2a1/mathematica-\
 AmhCode/hooks\""}, "URLArgument"], "]"}]}], ",", 
                     RowBox[{"\"IssueEventsURL\"", "\[Rule]", 
                     RowBox[{"URL", "[", 
+                    
                     TemplateBox[{
                     "\"https://api.github.com/repos/b3m2a1/mathematica-\
 AmhCode/issues/events{/number}\""}, "URLArgument"], "]"}]}], ",", 
@@ -2265,7 +2337,6 @@ repo}\""}, "URLArgument"], "]"}]}], ",",
                     "URLArgument"], "]"}]}], ",", 
                     RowBox[{"\"OrganizationsURL\"", "\[Rule]", 
                     RowBox[{"URL", "[", 
-                    
                     TemplateBox[{
                     "\"https://api.github.com/users/b3m2a1/orgs\""}, 
                     "URLArgument"], "]"}]}], ",", 
@@ -2367,7 +2438,6 @@ branches{/branch}\""}, "URLArgument"], "]"}]}], ",",
                     RowBox[{"URL", "[", 
                     
                     TemplateBox[{
-                    
                     "\"https://api.github.com/repos/b3m2a1/mathematica-BTools/\
 tags\""}, "URLArgument"], "]"}]}], ",", 
                     RowBox[{"\"BlobsURL\"", "\[Rule]", 
@@ -2456,7 +2526,6 @@ comments{/number}\""}, "URLArgument"], "]"}]}], ",",
 issues/comments{/number}\""}, "URLArgument"], "]"}]}], ",", 
                     RowBox[{"\"ContentsURL\"", "\[Rule]", 
                     RowBox[{"URL", "[", 
-                    
                     TemplateBox[{
                     "\"https://api.github.com/repos/b3m2a1/mathematica-BTools/\
 contents/{+path}\""}, "URLArgument"], "]"}]}], ",", 
@@ -2632,6 +2701,7 @@ PacletServer#BTools\""}], ",",
                     
                     TemplateBox[{"\"https://api.github.com/licenses/mit\""}, 
                     "URLArgument"], "]"}]}], ",", 
+                    
                     RowBox[{"\"NodeID\"", "\[Rule]", 
                     "\"MDc6TGljZW5zZTEz\""}]}], "\[RightAssociation]"}]}], 
                     ",", 
@@ -2676,7 +2746,6 @@ PacletServer#BTools\""}], ",",
                     "URLArgument"], "]"}]}], ",", 
                     RowBox[{"\"HTMLURL\"", "\[Rule]", 
                     RowBox[{"URL", "[", 
-                    
                     TemplateBox[{"\"https://github.com/b3m2a1\""}, 
                     "URLArgument"], "]"}]}], ",", 
                     RowBox[{"\"FollowersURL\"", "\[Rule]", 
@@ -2775,6 +2844,7 @@ ChemTools/keys{/key_id}\""}, "URLArgument"], "]"}]}], ",",
 ChemTools/collaborators{/collaborator}\""}, "URLArgument"], "]"}]}], ",", 
                     RowBox[{"\"TeamsURL\"", "\[Rule]", 
                     RowBox[{"URL", "[", 
+                    
                     TemplateBox[{
                     "\"https://api.github.com/repos/b3m2a1/mathematica-\
 ChemTools/teams\""}, "URLArgument"], "]"}]}], ",", 
@@ -2914,7 +2984,6 @@ ChemTools/compare/{base}...{head}\""}, "URLArgument"], "]"}]}], ",",
                     RowBox[{"URL", "[", 
                     
                     TemplateBox[{
-                    
                     "\"https://api.github.com/repos/b3m2a1/mathematica-\
 ChemTools/merges\""}, "URLArgument"], "]"}]}], ",", 
                     RowBox[{"\"ArchiveURL\"", "\[Rule]", 
@@ -9972,8 +10041,9 @@ Cell[BoxData[
               Evaluator -> Automatic, Method -> "Preemptive"], 
              Alignment -> {Center, Center}, ImageSize -> 
              Dynamic[{
-               Automatic, 3.5 CurrentValue["FontCapHeight"]/
-                AbsoluteCurrentValue[Magnification]}]], 
+               Automatic, 
+                3.5 (CurrentValue["FontCapHeight"]/AbsoluteCurrentValue[
+                 Magnification])}]], 
             FrameBox[
              StyleBox["\"\[Checkmark]\"", 
               Directive[
@@ -10014,8 +10084,9 @@ Cell[BoxData[
               Evaluator -> Automatic, Method -> "Preemptive"], 
              Alignment -> {Center, Center}, ImageSize -> 
              Dynamic[{
-               Automatic, 3.5 CurrentValue["FontCapHeight"]/
-                AbsoluteCurrentValue[Magnification]}]], 
+               Automatic, 
+                3.5 (CurrentValue["FontCapHeight"]/AbsoluteCurrentValue[
+                 Magnification])}]], 
             FrameBox[
              StyleBox["\"\[Checkmark]\"", 
               Directive[
@@ -18156,8 +18227,9 @@ Cell[BoxData[
               Evaluator -> Automatic, Method -> "Preemptive"], 
              Alignment -> {Center, Center}, ImageSize -> 
              Dynamic[{
-               Automatic, 3.5 CurrentValue["FontCapHeight"]/
-                AbsoluteCurrentValue[Magnification]}]], 
+               Automatic, 
+                3.5 (CurrentValue["FontCapHeight"]/AbsoluteCurrentValue[
+                 Magnification])}]], 
             FrameBox[
              StyleBox["\"\[Checkmark]\"", 
               Directive[
@@ -18198,8 +18270,9 @@ Cell[BoxData[
               Evaluator -> Automatic, Method -> "Preemptive"], 
              Alignment -> {Center, Center}, ImageSize -> 
              Dynamic[{
-               Automatic, 3.5 CurrentValue["FontCapHeight"]/
-                AbsoluteCurrentValue[Magnification]}]], 
+               Automatic, 
+                3.5 (CurrentValue["FontCapHeight"]/AbsoluteCurrentValue[
+                 Magnification])}]], 
             FrameBox[
              StyleBox["\"\[Checkmark]\"", 
               Directive[
@@ -19116,8 +19189,9 @@ Cell[BoxData[
               Evaluator -> Automatic, Method -> "Preemptive"], 
              Alignment -> {Center, Center}, ImageSize -> 
              Dynamic[{
-               Automatic, 3.5 CurrentValue["FontCapHeight"]/
-                AbsoluteCurrentValue[Magnification]}]], 
+               Automatic, 
+                3.5 (CurrentValue["FontCapHeight"]/AbsoluteCurrentValue[
+                 Magnification])}]], 
             FrameBox[
              StyleBox["\"\[Checkmark]\"", 
               Directive[
@@ -19158,8 +19232,9 @@ Cell[BoxData[
               Evaluator -> Automatic, Method -> "Preemptive"], 
              Alignment -> {Center, Center}, ImageSize -> 
              Dynamic[{
-               Automatic, 3.5 CurrentValue["FontCapHeight"]/
-                AbsoluteCurrentValue[Magnification]}]], 
+               Automatic, 
+                3.5 (CurrentValue["FontCapHeight"]/AbsoluteCurrentValue[
+                 Magnification])}]], 
             FrameBox[
              StyleBox["\"\[Checkmark]\"", 
               Directive[
@@ -20124,8 +20199,9 @@ Cell[BoxData[
               Evaluator -> Automatic, Method -> "Preemptive"], 
              Alignment -> {Center, Center}, ImageSize -> 
              Dynamic[{
-               Automatic, 3.5 CurrentValue["FontCapHeight"]/
-                AbsoluteCurrentValue[Magnification]}]], 
+               Automatic, 
+                3.5 (CurrentValue["FontCapHeight"]/AbsoluteCurrentValue[
+                 Magnification])}]], 
             FrameBox[
              StyleBox["\"\[Checkmark]\"", 
               Directive[
@@ -20166,8 +20242,9 @@ Cell[BoxData[
               Evaluator -> Automatic, Method -> "Preemptive"], 
              Alignment -> {Center, Center}, ImageSize -> 
              Dynamic[{
-               Automatic, 3.5 CurrentValue["FontCapHeight"]/
-                AbsoluteCurrentValue[Magnification]}]], 
+               Automatic, 
+                3.5 (CurrentValue["FontCapHeight"]/AbsoluteCurrentValue[
+                 Magnification])}]], 
             FrameBox[
              StyleBox["\"\[Checkmark]\"", 
               Directive[
@@ -21125,8 +21202,9 @@ Cell[BoxData[
               Evaluator -> Automatic, Method -> "Preemptive"], 
              Alignment -> {Center, Center}, ImageSize -> 
              Dynamic[{
-               Automatic, 3.5 CurrentValue["FontCapHeight"]/
-                AbsoluteCurrentValue[Magnification]}]], 
+               Automatic, 
+                3.5 (CurrentValue["FontCapHeight"]/AbsoluteCurrentValue[
+                 Magnification])}]], 
             FrameBox[
              StyleBox["\"\[Checkmark]\"", 
               Directive[
@@ -21167,8 +21245,9 @@ Cell[BoxData[
               Evaluator -> Automatic, Method -> "Preemptive"], 
              Alignment -> {Center, Center}, ImageSize -> 
              Dynamic[{
-               Automatic, 3.5 CurrentValue["FontCapHeight"]/
-                AbsoluteCurrentValue[Magnification]}]], 
+               Automatic, 
+                3.5 (CurrentValue["FontCapHeight"]/AbsoluteCurrentValue[
+                 Magnification])}]], 
             FrameBox[
              StyleBox["\"\[Checkmark]\"", 
               Directive[
@@ -21257,8 +21336,9 @@ Cell[BoxData[
               Evaluator -> Automatic, Method -> "Preemptive"], 
              Alignment -> {Center, Center}, ImageSize -> 
              Dynamic[{
-               Automatic, 3.5 CurrentValue["FontCapHeight"]/
-                AbsoluteCurrentValue[Magnification]}]], 
+               Automatic, 
+                3.5 (CurrentValue["FontCapHeight"]/AbsoluteCurrentValue[
+                 Magnification])}]], 
             FrameBox[
              StyleBox["\"\[Checkmark]\"", 
               Directive[
@@ -21299,8 +21379,9 @@ Cell[BoxData[
               Evaluator -> Automatic, Method -> "Preemptive"], 
              Alignment -> {Center, Center}, ImageSize -> 
              Dynamic[{
-               Automatic, 3.5 CurrentValue["FontCapHeight"]/
-                AbsoluteCurrentValue[Magnification]}]], 
+               Automatic, 
+                3.5 (CurrentValue["FontCapHeight"]/AbsoluteCurrentValue[
+                 Magnification])}]], 
             FrameBox[
              StyleBox["\"\[Checkmark]\"", 
               Directive[
@@ -21931,8 +22012,9 @@ Cell[BoxData[
               Evaluator -> Automatic, Method -> "Preemptive"], 
              Alignment -> {Center, Center}, ImageSize -> 
              Dynamic[{
-               Automatic, 3.5 CurrentValue["FontCapHeight"]/
-                AbsoluteCurrentValue[Magnification]}]], 
+               Automatic, 
+                3.5 (CurrentValue["FontCapHeight"]/AbsoluteCurrentValue[
+                 Magnification])}]], 
             FrameBox[
              StyleBox["\"\[Checkmark]\"", 
               Directive[
@@ -21973,8 +22055,9 @@ Cell[BoxData[
               Evaluator -> Automatic, Method -> "Preemptive"], 
              Alignment -> {Center, Center}, ImageSize -> 
              Dynamic[{
-               Automatic, 3.5 CurrentValue["FontCapHeight"]/
-                AbsoluteCurrentValue[Magnification]}]], 
+               Automatic, 
+                3.5 (CurrentValue["FontCapHeight"]/AbsoluteCurrentValue[
+                 Magnification])}]], 
             FrameBox[
              StyleBox["\"\[Checkmark]\"", 
               Directive[
@@ -24802,8 +24885,9 @@ Cell[BoxData[
               Evaluator -> Automatic, Method -> "Preemptive"], 
              Alignment -> {Center, Center}, ImageSize -> 
              Dynamic[{
-               Automatic, 3.5 CurrentValue["FontCapHeight"]/
-                AbsoluteCurrentValue[Magnification]}]], 
+               Automatic, 
+                3.5 (CurrentValue["FontCapHeight"]/AbsoluteCurrentValue[
+                 Magnification])}]], 
             FrameBox[
              StyleBox["\"\[Checkmark]\"", 
               Directive[
@@ -24844,8 +24928,9 @@ Cell[BoxData[
               Evaluator -> Automatic, Method -> "Preemptive"], 
              Alignment -> {Center, Center}, ImageSize -> 
              Dynamic[{
-               Automatic, 3.5 CurrentValue["FontCapHeight"]/
-                AbsoluteCurrentValue[Magnification]}]], 
+               Automatic, 
+                3.5 (CurrentValue["FontCapHeight"]/AbsoluteCurrentValue[
+                 Magnification])}]], 
             FrameBox[
              StyleBox["\"\[Checkmark]\"", 
               Directive[
@@ -26858,8 +26943,9 @@ Cell[BoxData[
               Evaluator -> Automatic, Method -> "Preemptive"], 
              Alignment -> {Center, Center}, ImageSize -> 
              Dynamic[{
-               Automatic, 3.5 CurrentValue["FontCapHeight"]/
-                AbsoluteCurrentValue[Magnification]}]], 
+               Automatic, 
+                3.5 (CurrentValue["FontCapHeight"]/AbsoluteCurrentValue[
+                 Magnification])}]], 
             FrameBox[
              StyleBox["\"\[Checkmark]\"", 
               Directive[
@@ -26900,8 +26986,9 @@ Cell[BoxData[
               Evaluator -> Automatic, Method -> "Preemptive"], 
              Alignment -> {Center, Center}, ImageSize -> 
              Dynamic[{
-               Automatic, 3.5 CurrentValue["FontCapHeight"]/
-                AbsoluteCurrentValue[Magnification]}]], 
+               Automatic, 
+                3.5 (CurrentValue["FontCapHeight"]/AbsoluteCurrentValue[
+                 Magnification])}]], 
             FrameBox[
              StyleBox["\"\[Checkmark]\"", 
               Directive[
@@ -26963,73 +27050,956 @@ Cell["Releases", "Subsection",
 
 Cell[CellGroupData[{
 
-Cell[BoxData[
- RowBox[{"GitHub", "[", 
-  RowBox[{"\"\<CreateRelease\>\"", ",", " ", "\"\<Options\>\""}], 
-  "]"}]], "MathematicaLanguageCode",
- CellChangeTimes->{{3.739752758981412*^9, 3.739752765263111*^9}},
- CellLabel->
-  "In[1366]:=",ExpressionUUID->"1c1718b9-ce42-43d3-b558-137eb5be31fe"],
+Cell["CreateRelease", "Subsubsection",
+ CellChangeTimes->{{3.7398937876006327`*^9, 
+  3.739893792255335*^9}},ExpressionUUID->"3c1413f7-e3bc-48b1-a854-\
+0f20ba444ad5"],
+
+Cell[CellGroupData[{
 
 Cell[BoxData[
- RowBox[{"{", 
+ RowBox[{"rel", " ", "=", "\n", "\t", 
+  RowBox[{"GitHub", "[", 
+   RowBox[{
+   "\"\<CreateRelease\>\"", ",", " ", "\n", "\t", "\t", 
+    "\"\<b3m2a1/BugTracker\>\"", ",", "\n", "\t", "\t", "\"\<v1.0.2\>\"", ",",
+     " ", "\n", "\t", "\t", 
+    RowBox[{"\"\<Name\>\"", "\[Rule]", "\"\<test\>\""}], ",", "\n", "\t", 
+    "\t", "\"\<ResultObject\>\""}], "\n", "\t", "\t", 
+   "]"}]}]], "MathematicaLanguageCode",
+ CellChangeTimes->{{3.739893804660164*^9, 3.7398938117123823`*^9}, {
+  3.7398938436808443`*^9, 3.739893853337503*^9}, {3.7398939027881603`*^9, 
+  3.739893910843253*^9}, {3.739893968747204*^9, 3.7398939917776527`*^9}},
+ CellLabel->"In[12]:=",ExpressionUUID->"4394fe64-93be-4a40-9295-3508c0796371"],
+
+Cell[BoxData[
+ InterpretationBox[
   RowBox[{
-   RowBox[{"\<\"Name\"\>", "\[Rule]", "Automatic"}], ",", 
-   RowBox[{"\<\"TargetCommitish\"\>", "\[Rule]", "Automatic"}], ",", 
-   RowBox[{"\<\"Description\"\>", "\[Rule]", "Automatic"}], ",", 
-   RowBox[{"\<\"Draft\"\>", "\[Rule]", "Automatic"}], ",", 
-   RowBox[{"\<\"PreRelease\"\>", "\[Rule]", "Automatic"}], ",", 
-   RowBox[{"\<\"Username\"\>", "\[Rule]", "Automatic"}], ",", 
-   RowBox[{"\<\"Password\"\>", "\[Rule]", "Automatic"}]}], "}"}]], "Output",
- CellChangeTimes->{3.739752765567634*^9},
- CellLabel->
-  "Out[1366]=",ExpressionUUID->"b522c56b-64f7-43d8-9875-e71777f2629c"]
+   TagBox["Success",
+    "SummaryHead"], "[", 
+   DynamicModuleBox[{Typeset`open$$ = False, Typeset`embedState$$ = "Ready"}, 
+    
+    TemplateBox[{PaneSelectorBox[{False -> GridBox[{{
+            PaneBox[
+             ButtonBox[
+              DynamicBox[
+               FEPrivate`FrontEndResource[
+               "FEBitmaps", "SquarePlusIconMedium"]], 
+              ButtonFunction :> (Typeset`open$$ = True), Appearance -> None, 
+              Evaluator -> Automatic, Method -> "Preemptive"], 
+             Alignment -> {Center, Center}, ImageSize -> 
+             Dynamic[{
+               Automatic, 3.5 CurrentValue["FontCapHeight"]/
+                AbsoluteCurrentValue[Magnification]}]], 
+            FrameBox[
+             StyleBox["\"\[Checkmark]\"", 
+              Directive[
+               RGBColor[
+               0.3607843137254902, 0.596078431372549, 0.3803921568627451], 
+               25], StripOnInput -> False], ContentPadding -> False, 
+             FrameStyle -> None, FrameMargins -> {{0, 0}, {0, 0}}, 
+             StripOnInput -> False], 
+            GridBox[{{
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"StatusCode\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox["201", "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"Command\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox["\"CreateRelease\"", "SummaryItem"]}]}}, 
+             GridBoxAlignment -> {
+              "Columns" -> {{Left}}, "Rows" -> {{Automatic}}}, AutoDelete -> 
+             False, GridBoxItemSize -> {
+              "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}, 
+             GridBoxSpacings -> {"Columns" -> {{2}}, "Rows" -> {{Automatic}}},
+              BaseStyle -> {
+              ShowStringCharacters -> False, NumberMarks -> False, 
+               PrintPrecision -> 3, ShowSyntaxStyles -> False}]}}, 
+          GridBoxAlignment -> {"Rows" -> {{Top}}}, AutoDelete -> False, 
+          GridBoxItemSize -> {
+           "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}, 
+          BaselinePosition -> {1, 1}], True -> GridBox[{{
+            PaneBox[
+             ButtonBox[
+              DynamicBox[
+               FEPrivate`FrontEndResource[
+               "FEBitmaps", "SquareMinusIconMedium"]], 
+              ButtonFunction :> (Typeset`open$$ = False), Appearance -> None, 
+              Evaluator -> Automatic, Method -> "Preemptive"], 
+             Alignment -> {Center, Center}, ImageSize -> 
+             Dynamic[{
+               Automatic, 3.5 CurrentValue["FontCapHeight"]/
+                AbsoluteCurrentValue[Magnification]}]], 
+            FrameBox[
+             StyleBox["\"\[Checkmark]\"", 
+              Directive[
+               RGBColor[
+               0.3607843137254902, 0.596078431372549, 0.3803921568627451], 
+               25], StripOnInput -> False], ContentPadding -> False, 
+             FrameStyle -> None, FrameMargins -> {{0, 0}, {0, 0}}, 
+             StripOnInput -> False], 
+            GridBox[{{
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"StatusCode\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox["201", "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"Command\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox["\"CreateRelease\"", "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"URL\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox[
+                  RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{
+                    "\"https://api.github.com/repos/b3m2a1/BugTracker/\
+releases/11817546\""}, "URLArgument"], "]"}], "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"AssetsURL\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox[
+                  RowBox[{"URL", "[", 
+                    TemplateBox[{
+                    "\"https://api.github.com/repos/b3m2a1/BugTracker/\
+releases/11817546/assets\""}, "URLArgument"], "]"}], "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"UploadURL\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox[
+                  RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{
+                    "\"https://uploads.github.com/repos/b3m2a1/BugTracker/\
+releases/11817546/assets{?name,label}\""}, "URLArgument"], "]"}], 
+                  "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"HTMLURL\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox[
+                  RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{
+                    "\"https://github.com/b3m2a1/BugTracker/releases/tag/v1.0.\
+2\""}, "URLArgument"], "]"}], "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"ID\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox["11817546", "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"NodeID\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox["\"MDc6UmVsZWFzZTExODE3NTQ2\"", "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"TagName\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox["\"v1.0.2\"", "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  
+                  TemplateBox[{"\"TargetCommitish\"", "\": \""}, 
+                   "RowDefault"], "SummaryItemAnnotation"], 
+                 "\[InvisibleSpace]", 
+                 TagBox["\"master\"", "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"Name\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox["\"test\"", "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"Draft\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox["False", "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"Author\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox[
+                  RowBox[{"\[LeftAssociation]", 
+                    RowBox[{
+                    RowBox[{"\"Login\"", "\[Rule]", "\"b3m2a1\""}], ",", 
+                    RowBox[{"\"ID\"", "\[Rule]", "18367787"}], ",", 
+                    
+                    RowBox[{
+                    "\"NodeID\"", "\[Rule]", "\"MDQ6VXNlcjE4MzY3Nzg3\""}], 
+                    ",", 
+                    RowBox[{"\"AvatarURL\"", "\[Rule]", 
+                    RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{
+                    "\"https://avatars1.githubusercontent.com/u/18367787?v=4\"\
+"}, "URLArgument"], "]"}]}], ",", 
+                    RowBox[{"\"GravatarID\"", "\[Rule]", "\"\""}], ",", 
+                    RowBox[{"\"URL\"", "\[Rule]", 
+                    RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{"\"https://api.github.com/users/b3m2a1\""}, 
+                    "URLArgument"], "]"}]}], ",", 
+                    RowBox[{"\"HTMLURL\"", "\[Rule]", 
+                    RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{"\"https://github.com/b3m2a1\""}, 
+                    "URLArgument"], "]"}]}], ",", 
+                    RowBox[{"\"FollowersURL\"", "\[Rule]", 
+                    RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{
+                    "\"https://api.github.com/users/b3m2a1/followers\""}, 
+                    "URLArgument"], "]"}]}], ",", 
+                    RowBox[{"\"FollowingURL\"", "\[Rule]", 
+                    RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{
+                    "\"https://api.github.com/users/b3m2a1/following{/other_\
+user}\""}, "URLArgument"], "]"}]}], ",", 
+                    RowBox[{"\"GistsURL\"", "\[Rule]", 
+                    RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{
+                    "\"https://api.github.com/users/b3m2a1/gists{/gist_id}\""}\
+, "URLArgument"], "]"}]}], ",", 
+                    RowBox[{"\"StarredURL\"", "\[Rule]", 
+                    RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{
+                    "\"https://api.github.com/users/b3m2a1/starred{/owner}{/\
+repo}\""}, "URLArgument"], "]"}]}], ",", 
+                    RowBox[{"\"SubscriptionsURL\"", "\[Rule]", 
+                    RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{
+                    "\"https://api.github.com/users/b3m2a1/subscriptions\""}, 
+                    "URLArgument"], "]"}]}], ",", 
+                    RowBox[{"\"OrganizationsURL\"", "\[Rule]", 
+                    RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{
+                    "\"https://api.github.com/users/b3m2a1/orgs\""}, 
+                    "URLArgument"], "]"}]}], ",", 
+                    RowBox[{"\"ReposURL\"", "\[Rule]", 
+                    RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{
+                    "\"https://api.github.com/users/b3m2a1/repos\""}, 
+                    "URLArgument"], "]"}]}], ",", 
+                    RowBox[{"\"EventsURL\"", "\[Rule]", 
+                    RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{
+                    "\"https://api.github.com/users/b3m2a1/events{/privacy}\"\
+"}, "URLArgument"], "]"}]}], ",", 
+                    RowBox[{"\"ReceivedEventsURL\"", "\[Rule]", 
+                    RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{
+                    "\"https://api.github.com/users/b3m2a1/received_events\""}\
+, "URLArgument"], "]"}]}], ",", 
+                    RowBox[{"\"Type\"", "\[Rule]", "\"User\""}], ",", 
+                    RowBox[{"\"SiteAdmin\"", "\[Rule]", "False"}]}], 
+                    "\[RightAssociation]"}], "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"Prerelease\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox["False", "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"CreatedAt\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox[
+                  TemplateBox[{
+                    RowBox[{"\"Wed 27 Jun 2018 09:33:16\"", 
+                    StyleBox[
+                    RowBox[{"\"GMT\"", "\[InvisibleSpace]", 
+                    StyleBox[
+                    RowBox[{"-", "7.`"}], NumberMarks -> False, StripOnInput -> 
+                    False]}], FontColor -> GrayLevel[0.5]]}], 
+                    RowBox[{"DateObject", "[", 
+                    RowBox[{
+                    RowBox[{"{", 
+                    
+                    RowBox[{
+                    "2018", ",", "6", ",", "27", ",", "9", ",", "33", ",", 
+                    "16"}], "}"}], ",", "\"Instant\"", ",", "\"Gregorian\"", 
+                    ",", 
+                    RowBox[{"-", "7.`"}]}], "]"}]}, "DateObject", Editable -> 
+                   False], "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"PublishedAt\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox[
+                  TemplateBox[{
+                    RowBox[{"\"Fri 6 Jul 2018 19:26:36\"", 
+                    StyleBox[
+                    RowBox[{"\"GMT\"", "\[InvisibleSpace]", 
+                    StyleBox[
+                    RowBox[{"-", "7.`"}], NumberMarks -> False, StripOnInput -> 
+                    False]}], FontColor -> GrayLevel[0.5]]}], 
+                    RowBox[{"DateObject", "[", 
+                    RowBox[{
+                    RowBox[{"{", 
+                    
+                    RowBox[{
+                    "2018", ",", "7", ",", "6", ",", "19", ",", "26", ",", 
+                    "36"}], "}"}], ",", "\"Instant\"", ",", "\"Gregorian\"", 
+                    ",", 
+                    RowBox[{"-", "7.`"}]}], "]"}]}, "DateObject", Editable -> 
+                   False], "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"Assets\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox[
+                  RowBox[{"{", "}"}], "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"TarballURL\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox[
+                  RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{
+                    "\"https://api.github.com/repos/b3m2a1/BugTracker/tarball/\
+v1.0.2\""}, "URLArgument"], "]"}], "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"ZipballURL\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox[
+                  RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{
+                    "\"https://api.github.com/repos/b3m2a1/BugTracker/zipball/\
+v1.0.2\""}, "URLArgument"], "]"}], "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"Body\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox["Null", "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"Tag\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox["\"GitHub: CreateRelease (201)\"", "SummaryItem"]}]}},
+              GridBoxAlignment -> {
+              "Columns" -> {{Left}}, "Rows" -> {{Automatic}}}, AutoDelete -> 
+             False, GridBoxItemSize -> {
+              "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}, 
+             GridBoxSpacings -> {"Columns" -> {{2}}, "Rows" -> {{Automatic}}},
+              BaseStyle -> {
+              ShowStringCharacters -> False, NumberMarks -> False, 
+               PrintPrecision -> 3, ShowSyntaxStyles -> False}]}}, 
+          GridBoxAlignment -> {"Rows" -> {{Top}}}, AutoDelete -> False, 
+          GridBoxItemSize -> {
+           "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}, 
+          BaselinePosition -> {1, 1}]}, 
+       Dynamic[Typeset`open$$], ImageSize -> Automatic]},
+     "SummaryPanel"],
+    DynamicModuleValues:>{}], "]"}],
+  Success["GitHub: CreateRelease (201)", 
+   Association[
+   "StatusCode" -> 201, "Command" -> "CreateRelease", "URL" -> 
+    URL["https://api.github.com/repos/b3m2a1/BugTracker/releases/11817546"], 
+    "AssetsURL" -> 
+    URL["https://api.github.com/repos/b3m2a1/BugTracker/releases/11817546/\
+assets"], "UploadURL" -> 
+    URL["https://uploads.github.com/repos/b3m2a1/BugTracker/releases/11817546/\
+assets{?name,label}"], "HTMLURL" -> 
+    URL["https://github.com/b3m2a1/BugTracker/releases/tag/v1.0.2"], "ID" -> 
+    11817546, "NodeID" -> "MDc6UmVsZWFzZTExODE3NTQ2", "TagName" -> "v1.0.2", 
+    "TargetCommitish" -> "master", "Name" -> "test", "Draft" -> False, 
+    "Author" -> Association[
+     "Login" -> "b3m2a1", "ID" -> 18367787, "NodeID" -> 
+      "MDQ6VXNlcjE4MzY3Nzg3", "AvatarURL" -> 
+      URL["https://avatars1.githubusercontent.com/u/18367787?v=4"], 
+      "GravatarID" -> "", "URL" -> URL["https://api.github.com/users/b3m2a1"],
+       "HTMLURL" -> URL["https://github.com/b3m2a1"], "FollowersURL" -> 
+      URL["https://api.github.com/users/b3m2a1/followers"], "FollowingURL" -> 
+      URL["https://api.github.com/users/b3m2a1/following{/other_user}"], 
+      "GistsURL" -> 
+      URL["https://api.github.com/users/b3m2a1/gists{/gist_id}"], 
+      "StarredURL" -> 
+      URL["https://api.github.com/users/b3m2a1/starred{/owner}{/repo}"], 
+      "SubscriptionsURL" -> 
+      URL["https://api.github.com/users/b3m2a1/subscriptions"], 
+      "OrganizationsURL" -> URL["https://api.github.com/users/b3m2a1/orgs"], 
+      "ReposURL" -> URL["https://api.github.com/users/b3m2a1/repos"], 
+      "EventsURL" -> 
+      URL["https://api.github.com/users/b3m2a1/events{/privacy}"], 
+      "ReceivedEventsURL" -> 
+      URL["https://api.github.com/users/b3m2a1/received_events"], "Type" -> 
+      "User", "SiteAdmin" -> False], "Prerelease" -> False, "CreatedAt" -> 
+    DateObject[{2018, 6, 27, 9, 33, 16}, "Instant", "Gregorian", -7.], 
+    "PublishedAt" -> 
+    DateObject[{2018, 7, 6, 19, 26, 36}, "Instant", "Gregorian", -7.], 
+    "Assets" -> {}, "TarballURL" -> 
+    URL["https://api.github.com/repos/b3m2a1/BugTracker/tarball/v1.0.2"], 
+    "ZipballURL" -> 
+    URL["https://api.github.com/repos/b3m2a1/BugTracker/zipball/v1.0.2"], 
+    "Body" -> Null]],
+  Editable->False,
+  SelectWithContents->True,
+  Selectable->False]], "Output",
+ CellChangeTimes->{
+  3.739752765567634*^9, {3.739893882541129*^9, 3.7398938981389093`*^9}, 
+   3.7398939967060137`*^9},
+ CellLabel->"Out[12]=",ExpressionUUID->"f61a8214-94ed-4cdd-ae06-3ec79e9d75de"]
+}, Open  ]]
 }, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["EditRelease", "Subsubsection",
+ CellChangeTimes->{{3.739894003546*^9, 
+  3.739894005560794*^9}},ExpressionUUID->"a8b101be-e42d-40fd-b8c8-\
+c1199451bdab"],
 
 Cell[CellGroupData[{
 
 Cell[BoxData[
  RowBox[{"GitHub", "[", 
-  RowBox[{"\"\<EditRelease\>\"", ",", " ", "\"\<Options\>\""}], 
+  RowBox[{
+  "\"\<EditRelease\>\"", ",", " ", "\n", "\t", "\"\<b3m2a1/BugTracker\>\"", 
+   ",", "\n", "\t", 
+   RowBox[{"rel", "[", "\"\<ID\>\"", "]"}], ",", "\n", "\t", 
+   RowBox[{"\"\<Description\>\"", "\[Rule]", "\"\<test release\>\""}], ",", 
+   "\n", "\t", "\"\<ResultObject\>\""}], "\n", "\t", 
   "]"}]], "MathematicaLanguageCode",
- CellChangeTimes->{{3.739752758981412*^9, 3.739752771734391*^9}},
- CellLabel->
-  "In[1367]:=",ExpressionUUID->"3912a44d-671d-4355-9065-9e22feefcf36"],
+ CellChangeTimes->{{3.739752758981412*^9, 3.739752771734391*^9}, {
+  3.739894012605863*^9, 3.7398940386098547`*^9}},
+ CellLabel->"In[14]:=",ExpressionUUID->"3912a44d-671d-4355-9065-9e22feefcf36"],
 
 Cell[BoxData[
- RowBox[{"{", 
+ InterpretationBox[
   RowBox[{
-   RowBox[{"\<\"Name\"\>", "\[Rule]", "Automatic"}], ",", 
-   RowBox[{"\<\"TagName\"\>", "\[Rule]", "Automatic"}], ",", 
-   RowBox[{"\<\"TargetCommitish\"\>", "\[Rule]", "Automatic"}], ",", 
-   RowBox[{"\<\"Description\"\>", "\[Rule]", "Automatic"}], ",", 
-   RowBox[{"\<\"Draft\"\>", "\[Rule]", "Automatic"}], ",", 
-   RowBox[{"\<\"PreRelease\"\>", "\[Rule]", "Automatic"}], ",", 
-   RowBox[{"\<\"Username\"\>", "\[Rule]", "Automatic"}], ",", 
-   RowBox[{"\<\"Password\"\>", "\[Rule]", "Automatic"}]}], "}"}]], "Output",
- CellChangeTimes->{3.739752772024283*^9},
- CellLabel->
-  "Out[1367]=",ExpressionUUID->"59d8c727-d8de-47dc-9d8f-d2fa9964d393"]
+   TagBox["Success",
+    "SummaryHead"], "[", 
+   DynamicModuleBox[{Typeset`open$$ = False, Typeset`embedState$$ = "Ready"}, 
+    
+    TemplateBox[{PaneSelectorBox[{False -> GridBox[{{
+            PaneBox[
+             ButtonBox[
+              DynamicBox[
+               FEPrivate`FrontEndResource[
+               "FEBitmaps", "SquarePlusIconMedium"]], 
+              ButtonFunction :> (Typeset`open$$ = True), Appearance -> None, 
+              Evaluator -> Automatic, Method -> "Preemptive"], 
+             Alignment -> {Center, Center}, ImageSize -> 
+             Dynamic[{
+               Automatic, 3.5 CurrentValue["FontCapHeight"]/
+                AbsoluteCurrentValue[Magnification]}]], 
+            FrameBox[
+             StyleBox["\"\[Checkmark]\"", 
+              Directive[
+               RGBColor[
+               0.3607843137254902, 0.596078431372549, 0.3803921568627451], 
+               25], StripOnInput -> False], ContentPadding -> False, 
+             FrameStyle -> None, FrameMargins -> {{0, 0}, {0, 0}}, 
+             StripOnInput -> False], 
+            GridBox[{{
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"StatusCode\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox["200", "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"Command\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox["\"EditRelease\"", "SummaryItem"]}]}}, 
+             GridBoxAlignment -> {
+              "Columns" -> {{Left}}, "Rows" -> {{Automatic}}}, AutoDelete -> 
+             False, GridBoxItemSize -> {
+              "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}, 
+             GridBoxSpacings -> {"Columns" -> {{2}}, "Rows" -> {{Automatic}}},
+              BaseStyle -> {
+              ShowStringCharacters -> False, NumberMarks -> False, 
+               PrintPrecision -> 3, ShowSyntaxStyles -> False}]}}, 
+          GridBoxAlignment -> {"Rows" -> {{Top}}}, AutoDelete -> False, 
+          GridBoxItemSize -> {
+           "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}, 
+          BaselinePosition -> {1, 1}], True -> GridBox[{{
+            PaneBox[
+             ButtonBox[
+              DynamicBox[
+               FEPrivate`FrontEndResource[
+               "FEBitmaps", "SquareMinusIconMedium"]], 
+              ButtonFunction :> (Typeset`open$$ = False), Appearance -> None, 
+              Evaluator -> Automatic, Method -> "Preemptive"], 
+             Alignment -> {Center, Center}, ImageSize -> 
+             Dynamic[{
+               Automatic, 3.5 CurrentValue["FontCapHeight"]/
+                AbsoluteCurrentValue[Magnification]}]], 
+            FrameBox[
+             StyleBox["\"\[Checkmark]\"", 
+              Directive[
+               RGBColor[
+               0.3607843137254902, 0.596078431372549, 0.3803921568627451], 
+               25], StripOnInput -> False], ContentPadding -> False, 
+             FrameStyle -> None, FrameMargins -> {{0, 0}, {0, 0}}, 
+             StripOnInput -> False], 
+            GridBox[{{
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"StatusCode\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox["200", "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"Command\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox["\"EditRelease\"", "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"URL\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox[
+                  RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{
+                    "\"https://api.github.com/repos/b3m2a1/BugTracker/\
+releases/11817546\""}, "URLArgument"], "]"}], "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"AssetsURL\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox[
+                  RowBox[{"URL", "[", 
+                    TemplateBox[{
+                    "\"https://api.github.com/repos/b3m2a1/BugTracker/\
+releases/11817546/assets\""}, "URLArgument"], "]"}], "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"UploadURL\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox[
+                  RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{
+                    "\"https://uploads.github.com/repos/b3m2a1/BugTracker/\
+releases/11817546/assets{?name,label}\""}, "URLArgument"], "]"}], 
+                  "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"HTMLURL\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox[
+                  RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{
+                    "\"https://github.com/b3m2a1/BugTracker/releases/tag/v1.0.\
+2\""}, "URLArgument"], "]"}], "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"ID\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox["11817546", "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"NodeID\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox["\"MDc6UmVsZWFzZTExODE3NTQ2\"", "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"TagName\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox["\"v1.0.2\"", "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  
+                  TemplateBox[{"\"TargetCommitish\"", "\": \""}, 
+                   "RowDefault"], "SummaryItemAnnotation"], 
+                 "\[InvisibleSpace]", 
+                 TagBox["\"master\"", "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"Name\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox["\"test\"", "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"Draft\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox["False", "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"Author\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox[
+                  RowBox[{"\[LeftAssociation]", 
+                    RowBox[{
+                    RowBox[{"\"Login\"", "\[Rule]", "\"b3m2a1\""}], ",", 
+                    RowBox[{"\"ID\"", "\[Rule]", "18367787"}], ",", 
+                    
+                    RowBox[{
+                    "\"NodeID\"", "\[Rule]", "\"MDQ6VXNlcjE4MzY3Nzg3\""}], 
+                    ",", 
+                    RowBox[{"\"AvatarURL\"", "\[Rule]", 
+                    RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{
+                    "\"https://avatars1.githubusercontent.com/u/18367787?v=4\"\
+"}, "URLArgument"], "]"}]}], ",", 
+                    RowBox[{"\"GravatarID\"", "\[Rule]", "\"\""}], ",", 
+                    RowBox[{"\"URL\"", "\[Rule]", 
+                    RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{"\"https://api.github.com/users/b3m2a1\""}, 
+                    "URLArgument"], "]"}]}], ",", 
+                    RowBox[{"\"HTMLURL\"", "\[Rule]", 
+                    RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{"\"https://github.com/b3m2a1\""}, 
+                    "URLArgument"], "]"}]}], ",", 
+                    RowBox[{"\"FollowersURL\"", "\[Rule]", 
+                    RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{
+                    "\"https://api.github.com/users/b3m2a1/followers\""}, 
+                    "URLArgument"], "]"}]}], ",", 
+                    RowBox[{"\"FollowingURL\"", "\[Rule]", 
+                    RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{
+                    "\"https://api.github.com/users/b3m2a1/following{/other_\
+user}\""}, "URLArgument"], "]"}]}], ",", 
+                    RowBox[{"\"GistsURL\"", "\[Rule]", 
+                    RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{
+                    "\"https://api.github.com/users/b3m2a1/gists{/gist_id}\""}\
+, "URLArgument"], "]"}]}], ",", 
+                    RowBox[{"\"StarredURL\"", "\[Rule]", 
+                    RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{
+                    "\"https://api.github.com/users/b3m2a1/starred{/owner}{/\
+repo}\""}, "URLArgument"], "]"}]}], ",", 
+                    RowBox[{"\"SubscriptionsURL\"", "\[Rule]", 
+                    RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{
+                    "\"https://api.github.com/users/b3m2a1/subscriptions\""}, 
+                    "URLArgument"], "]"}]}], ",", 
+                    RowBox[{"\"OrganizationsURL\"", "\[Rule]", 
+                    RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{
+                    "\"https://api.github.com/users/b3m2a1/orgs\""}, 
+                    "URLArgument"], "]"}]}], ",", 
+                    RowBox[{"\"ReposURL\"", "\[Rule]", 
+                    RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{
+                    "\"https://api.github.com/users/b3m2a1/repos\""}, 
+                    "URLArgument"], "]"}]}], ",", 
+                    RowBox[{"\"EventsURL\"", "\[Rule]", 
+                    RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{
+                    "\"https://api.github.com/users/b3m2a1/events{/privacy}\"\
+"}, "URLArgument"], "]"}]}], ",", 
+                    RowBox[{"\"ReceivedEventsURL\"", "\[Rule]", 
+                    RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{
+                    "\"https://api.github.com/users/b3m2a1/received_events\""}\
+, "URLArgument"], "]"}]}], ",", 
+                    RowBox[{"\"Type\"", "\[Rule]", "\"User\""}], ",", 
+                    RowBox[{"\"SiteAdmin\"", "\[Rule]", "False"}]}], 
+                    "\[RightAssociation]"}], "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"Prerelease\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox["False", "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"CreatedAt\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox[
+                  TemplateBox[{
+                    RowBox[{"\"Wed 27 Jun 2018 09:33:16\"", 
+                    StyleBox[
+                    RowBox[{"\"GMT\"", "\[InvisibleSpace]", 
+                    StyleBox[
+                    RowBox[{"-", "7.`"}], NumberMarks -> False, StripOnInput -> 
+                    False]}], FontColor -> GrayLevel[0.5]]}], 
+                    RowBox[{"DateObject", "[", 
+                    RowBox[{
+                    RowBox[{"{", 
+                    
+                    RowBox[{
+                    "2018", ",", "6", ",", "27", ",", "9", ",", "33", ",", 
+                    "16"}], "}"}], ",", "\"Instant\"", ",", "\"Gregorian\"", 
+                    ",", 
+                    RowBox[{"-", "7.`"}]}], "]"}]}, "DateObject", Editable -> 
+                   False], "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"PublishedAt\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox[
+                  TemplateBox[{
+                    RowBox[{"\"Fri 6 Jul 2018 19:26:36\"", 
+                    StyleBox[
+                    RowBox[{"\"GMT\"", "\[InvisibleSpace]", 
+                    StyleBox[
+                    RowBox[{"-", "7.`"}], NumberMarks -> False, StripOnInput -> 
+                    False]}], FontColor -> GrayLevel[0.5]]}], 
+                    RowBox[{"DateObject", "[", 
+                    RowBox[{
+                    RowBox[{"{", 
+                    
+                    RowBox[{
+                    "2018", ",", "7", ",", "6", ",", "19", ",", "26", ",", 
+                    "36"}], "}"}], ",", "\"Instant\"", ",", "\"Gregorian\"", 
+                    ",", 
+                    RowBox[{"-", "7.`"}]}], "]"}]}, "DateObject", Editable -> 
+                   False], "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"Assets\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox[
+                  RowBox[{"{", "}"}], "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"TarballURL\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox[
+                  RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{
+                    "\"https://api.github.com/repos/b3m2a1/BugTracker/tarball/\
+v1.0.2\""}, "URLArgument"], "]"}], "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"ZipballURL\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox[
+                  RowBox[{"URL", "[", 
+                    
+                    TemplateBox[{
+                    "\"https://api.github.com/repos/b3m2a1/BugTracker/zipball/\
+v1.0.2\""}, "URLArgument"], "]"}], "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"Body\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox["\"test release\"", "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"Tag\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox["\"GitHub: EditRelease (200)\"", "SummaryItem"]}]}}, 
+             GridBoxAlignment -> {
+              "Columns" -> {{Left}}, "Rows" -> {{Automatic}}}, AutoDelete -> 
+             False, GridBoxItemSize -> {
+              "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}, 
+             GridBoxSpacings -> {"Columns" -> {{2}}, "Rows" -> {{Automatic}}},
+              BaseStyle -> {
+              ShowStringCharacters -> False, NumberMarks -> False, 
+               PrintPrecision -> 3, ShowSyntaxStyles -> False}]}}, 
+          GridBoxAlignment -> {"Rows" -> {{Top}}}, AutoDelete -> False, 
+          GridBoxItemSize -> {
+           "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}, 
+          BaselinePosition -> {1, 1}]}, 
+       Dynamic[Typeset`open$$], ImageSize -> Automatic]},
+     "SummaryPanel"],
+    DynamicModuleValues:>{}], "]"}],
+  Success["GitHub: EditRelease (200)", 
+   Association[
+   "StatusCode" -> 200, "Command" -> "EditRelease", "URL" -> 
+    URL["https://api.github.com/repos/b3m2a1/BugTracker/releases/11817546"], 
+    "AssetsURL" -> 
+    URL["https://api.github.com/repos/b3m2a1/BugTracker/releases/11817546/\
+assets"], "UploadURL" -> 
+    URL["https://uploads.github.com/repos/b3m2a1/BugTracker/releases/11817546/\
+assets{?name,label}"], "HTMLURL" -> 
+    URL["https://github.com/b3m2a1/BugTracker/releases/tag/v1.0.2"], "ID" -> 
+    11817546, "NodeID" -> "MDc6UmVsZWFzZTExODE3NTQ2", "TagName" -> "v1.0.2", 
+    "TargetCommitish" -> "master", "Name" -> "test", "Draft" -> False, 
+    "Author" -> Association[
+     "Login" -> "b3m2a1", "ID" -> 18367787, "NodeID" -> 
+      "MDQ6VXNlcjE4MzY3Nzg3", "AvatarURL" -> 
+      URL["https://avatars1.githubusercontent.com/u/18367787?v=4"], 
+      "GravatarID" -> "", "URL" -> URL["https://api.github.com/users/b3m2a1"],
+       "HTMLURL" -> URL["https://github.com/b3m2a1"], "FollowersURL" -> 
+      URL["https://api.github.com/users/b3m2a1/followers"], "FollowingURL" -> 
+      URL["https://api.github.com/users/b3m2a1/following{/other_user}"], 
+      "GistsURL" -> 
+      URL["https://api.github.com/users/b3m2a1/gists{/gist_id}"], 
+      "StarredURL" -> 
+      URL["https://api.github.com/users/b3m2a1/starred{/owner}{/repo}"], 
+      "SubscriptionsURL" -> 
+      URL["https://api.github.com/users/b3m2a1/subscriptions"], 
+      "OrganizationsURL" -> URL["https://api.github.com/users/b3m2a1/orgs"], 
+      "ReposURL" -> URL["https://api.github.com/users/b3m2a1/repos"], 
+      "EventsURL" -> 
+      URL["https://api.github.com/users/b3m2a1/events{/privacy}"], 
+      "ReceivedEventsURL" -> 
+      URL["https://api.github.com/users/b3m2a1/received_events"], "Type" -> 
+      "User", "SiteAdmin" -> False], "Prerelease" -> False, "CreatedAt" -> 
+    DateObject[{2018, 6, 27, 9, 33, 16}, "Instant", "Gregorian", -7.], 
+    "PublishedAt" -> 
+    DateObject[{2018, 7, 6, 19, 26, 36}, "Instant", "Gregorian", -7.], 
+    "Assets" -> {}, "TarballURL" -> 
+    URL["https://api.github.com/repos/b3m2a1/BugTracker/tarball/v1.0.2"], 
+    "ZipballURL" -> 
+    URL["https://api.github.com/repos/b3m2a1/BugTracker/zipball/v1.0.2"], 
+    "Body" -> "test release"]],
+  Editable->False,
+  SelectWithContents->True,
+  Selectable->False]], "Output",
+ CellChangeTimes->{3.739894039172083*^9},
+ CellLabel->"Out[14]=",ExpressionUUID->"8f098084-4293-4e04-9254-180cba2aa715"]
+}, Open  ]]
 }, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["DeleteRelease", "Subsubsection",
+ CellChangeTimes->{{3.739894050893956*^9, 
+  3.739894053622401*^9}},ExpressionUUID->"dcf26a5f-69e4-44c7-b279-\
+d638f23b4d96"],
 
 Cell[CellGroupData[{
 
 Cell[BoxData[
  RowBox[{"GitHub", "[", 
-  RowBox[{"\"\<DeleteRelease\>\"", ",", " ", "\"\<Options\>\""}], 
-  "]"}]], "MathematicaLanguageCode",
- CellChangeTimes->{{3.739752758981412*^9, 3.7397527795669193`*^9}},
- CellLabel->
-  "In[1368]:=",ExpressionUUID->"e6c7ac99-d8e1-4601-be69-9c4efce76c05"],
+  RowBox[{
+  "\"\<DeleteRelease\>\"", ",", " ", "\n", "\t", "\"\<b3m2a1/BugTracker\>\"", 
+   ",", "\n", "\t", 
+   RowBox[{"rel", "[", "\"\<ID\>\"", "]"}], ",", "\n", "\t", 
+   "\"\<ResultObject\>\""}], "\n", "\t", "]"}]], "MathematicaLanguageCode",
+ CellChangeTimes->{{3.739752758981412*^9, 3.7397527795669193`*^9}, {
+  3.739894073284285*^9, 3.739894083881894*^9}},
+ CellLabel->"In[15]:=",ExpressionUUID->"e6c7ac99-d8e1-4601-be69-9c4efce76c05"],
 
 Cell[BoxData[
- RowBox[{"{", 
+ InterpretationBox[
   RowBox[{
-   RowBox[{"\<\"Username\"\>", "\[Rule]", "Automatic"}], ",", 
-   RowBox[{"\<\"Password\"\>", "\[Rule]", "Automatic"}]}], "}"}]], "Output",
- CellChangeTimes->{3.739752779944887*^9},
- CellLabel->
-  "Out[1368]=",ExpressionUUID->"f938a3d7-f3a7-4034-a6aa-7d64198bb9b2"]
+   TagBox["Success",
+    "SummaryHead"], "[", 
+   DynamicModuleBox[{Typeset`open$$ = False, Typeset`embedState$$ = "Ready"}, 
+    
+    TemplateBox[{PaneSelectorBox[{False -> GridBox[{{
+            PaneBox[
+             ButtonBox[
+              DynamicBox[
+               FEPrivate`FrontEndResource[
+               "FEBitmaps", "SquarePlusIconMedium"]], 
+              ButtonFunction :> (Typeset`open$$ = True), Appearance -> None, 
+              Evaluator -> Automatic, Method -> "Preemptive"], 
+             Alignment -> {Center, Center}, ImageSize -> 
+             Dynamic[{
+               Automatic, 3.5 CurrentValue["FontCapHeight"]/
+                AbsoluteCurrentValue[Magnification]}]], 
+            FrameBox[
+             StyleBox["\"\[Checkmark]\"", 
+              Directive[
+               RGBColor[
+               0.3607843137254902, 0.596078431372549, 0.3803921568627451], 
+               25], StripOnInput -> False], ContentPadding -> False, 
+             FrameStyle -> None, FrameMargins -> {{0, 0}, {0, 0}}, 
+             StripOnInput -> False], 
+            GridBox[{{
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"StatusCode\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox["204", "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"Command\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox["\"DeleteRelease\"", "SummaryItem"]}]}}, 
+             GridBoxAlignment -> {
+              "Columns" -> {{Left}}, "Rows" -> {{Automatic}}}, AutoDelete -> 
+             False, GridBoxItemSize -> {
+              "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}, 
+             GridBoxSpacings -> {"Columns" -> {{2}}, "Rows" -> {{Automatic}}},
+              BaseStyle -> {
+              ShowStringCharacters -> False, NumberMarks -> False, 
+               PrintPrecision -> 3, ShowSyntaxStyles -> False}]}}, 
+          GridBoxAlignment -> {"Rows" -> {{Top}}}, AutoDelete -> False, 
+          GridBoxItemSize -> {
+           "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}, 
+          BaselinePosition -> {1, 1}], True -> GridBox[{{
+            PaneBox[
+             ButtonBox[
+              DynamicBox[
+               FEPrivate`FrontEndResource[
+               "FEBitmaps", "SquareMinusIconMedium"]], 
+              ButtonFunction :> (Typeset`open$$ = False), Appearance -> None, 
+              Evaluator -> Automatic, Method -> "Preemptive"], 
+             Alignment -> {Center, Center}, ImageSize -> 
+             Dynamic[{
+               Automatic, 3.5 CurrentValue["FontCapHeight"]/
+                AbsoluteCurrentValue[Magnification]}]], 
+            FrameBox[
+             StyleBox["\"\[Checkmark]\"", 
+              Directive[
+               RGBColor[
+               0.3607843137254902, 0.596078431372549, 0.3803921568627451], 
+               25], StripOnInput -> False], ContentPadding -> False, 
+             FrameStyle -> None, FrameMargins -> {{0, 0}, {0, 0}}, 
+             StripOnInput -> False], 
+            GridBox[{{
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"StatusCode\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox["204", "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"Command\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox["\"DeleteRelease\"", "SummaryItem"]}]}, {
+               RowBox[{
+                 TagBox[
+                  TemplateBox[{"\"Tag\"", "\": \""}, "RowDefault"], 
+                  "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                 TagBox["\"GitHub: DeleteRelease (204)\"", "SummaryItem"]}]}},
+              GridBoxAlignment -> {
+              "Columns" -> {{Left}}, "Rows" -> {{Automatic}}}, AutoDelete -> 
+             False, GridBoxItemSize -> {
+              "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}, 
+             GridBoxSpacings -> {"Columns" -> {{2}}, "Rows" -> {{Automatic}}},
+              BaseStyle -> {
+              ShowStringCharacters -> False, NumberMarks -> False, 
+               PrintPrecision -> 3, ShowSyntaxStyles -> False}]}}, 
+          GridBoxAlignment -> {"Rows" -> {{Top}}}, AutoDelete -> False, 
+          GridBoxItemSize -> {
+           "Columns" -> {{Automatic}}, "Rows" -> {{Automatic}}}, 
+          BaselinePosition -> {1, 1}]}, 
+       Dynamic[Typeset`open$$], ImageSize -> Automatic]},
+     "SummaryPanel"],
+    DynamicModuleValues:>{}], "]"}],
+  Success["GitHub: DeleteRelease (204)", 
+   Association["StatusCode" -> 204, "Command" -> "DeleteRelease"]],
+  Editable->False,
+  SelectWithContents->True,
+  Selectable->False]], "Output",
+ CellChangeTimes->{3.739752779944887*^9, 3.7398940846336412`*^9},
+ CellLabel->"Out[15]=",ExpressionUUID->"07e49adf-dbff-4f07-a9c6-8c7cbb6f9128"]
+}, Open  ]]
 }, Open  ]]
 }, Open  ]],
 
@@ -27124,130 +28094,148 @@ Cell[CellGroupData[{
 Cell[1318, 37, 306, 5, 51, "Section",ExpressionUUID->"93c8d83c-8a4d-4def-b15c-b6a86d4aa5e6"],
 Cell[1627, 44, 160, 3, 35, "Text",ExpressionUUID->"519cf628-a454-444c-8a96-ea57a06c3151"],
 Cell[1790, 49, 255, 5, 36, "MathematicaLanguageCode",ExpressionUUID->"10bbb9f6-c88c-4dd7-9695-23872ec6fa41"],
-Cell[2048, 56, 535, 14, 58, "Text",ExpressionUUID->"99d02f82-5652-423c-8939-d30c5c1bc257"],
+Cell[2048, 56, 595, 17, 58, "Text",ExpressionUUID->"99d02f82-5652-423c-8939-d30c5c1bc257"],
 Cell[CellGroupData[{
-Cell[2608, 74, 160, 3, 41, "Subsection",ExpressionUUID->"8c3e277b-7b83-42ec-80c0-18ffdedbdfef"],
-Cell[2771, 79, 183, 3, 35, "Text",ExpressionUUID->"147157ac-2ea3-493f-8ad6-0036ae768c43"],
-Cell[2957, 84, 291, 6, 36, "MathematicaLanguageCode",ExpressionUUID->"0b47c79f-6f6f-4cd0-9743-22807c47a23c"],
-Cell[3251, 92, 199, 3, 35, "Text",ExpressionUUID->"2a61367a-1301-41bb-b92b-f98994340a59"],
+Cell[2668, 77, 160, 3, 41, "Subsection",ExpressionUUID->"8c3e277b-7b83-42ec-80c0-18ffdedbdfef"],
+Cell[2831, 82, 183, 3, 35, "Text",ExpressionUUID->"147157ac-2ea3-493f-8ad6-0036ae768c43"],
+Cell[3017, 87, 291, 6, 36, "MathematicaLanguageCode",ExpressionUUID->"0b47c79f-6f6f-4cd0-9743-22807c47a23c"],
+Cell[3311, 95, 199, 3, 35, "Text",ExpressionUUID->"2a61367a-1301-41bb-b92b-f98994340a59"],
 Cell[CellGroupData[{
-Cell[3475, 99, 421, 12, 32, "Item",ExpressionUUID->"80df92d0-419f-4359-8a24-3d176943862a"],
-Cell[3899, 113, 445, 13, 32, "Item",ExpressionUUID->"598f9601-1c2d-4021-b2f6-a26fd4c1a80c"],
-Cell[4347, 128, 520, 12, 32, "Item",ExpressionUUID->"1dbf8c48-6f99-41fd-a4da-6588ef6697cf"],
-Cell[4870, 142, 568, 13, 32, "Item",ExpressionUUID->"ab03dc40-3601-44dc-9e7f-5c5ef8996f18"],
-Cell[5441, 157, 814, 21, 32, "Item",ExpressionUUID->"a822ea80-aae5-40f9-b163-be624b1ffdd0"]
+Cell[3535, 102, 421, 12, 32, "Item",ExpressionUUID->"80df92d0-419f-4359-8a24-3d176943862a"],
+Cell[3959, 116, 445, 13, 32, "Item",ExpressionUUID->"598f9601-1c2d-4021-b2f6-a26fd4c1a80c"],
+Cell[4407, 131, 507, 12, 32, "Item",ExpressionUUID->"1dbf8c48-6f99-41fd-a4da-6588ef6697cf"],
+Cell[4917, 145, 565, 13, 32, "Item",ExpressionUUID->"ab03dc40-3601-44dc-9e7f-5c5ef8996f18"],
+Cell[5485, 160, 814, 21, 32, "Item",ExpressionUUID->"a822ea80-aae5-40f9-b163-be624b1ffdd0"]
 }, Open  ]],
-Cell[6270, 181, 469, 11, 35, "Text",ExpressionUUID->"872ab431-e74b-4448-85cb-b389d00f177c"],
+Cell[6314, 184, 469, 11, 35, "Text",ExpressionUUID->"872ab431-e74b-4448-85cb-b389d00f177c"],
 Cell[CellGroupData[{
-Cell[6764, 196, 480, 11, 32, "Item",ExpressionUUID->"ed08f2ec-3d3f-4835-bb48-b1595734e8d6"],
-Cell[7247, 209, 535, 13, 32, "Item",ExpressionUUID->"22904a0a-266a-4015-b31c-0c3f0bea1d6d"]
+Cell[6808, 199, 480, 11, 32, "Item",ExpressionUUID->"ed08f2ec-3d3f-4835-bb48-b1595734e8d6"],
+Cell[7291, 212, 535, 13, 53, "Item",ExpressionUUID->"22904a0a-266a-4015-b31c-0c3f0bea1d6d"]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[7819, 227, 168, 3, 40, "Subsubsection",ExpressionUUID->"898d4488-1e54-4415-9d95-141b27120b9a"],
-Cell[7990, 232, 307, 6, 35, "Text",ExpressionUUID->"21b6c1fa-438b-4bf1-9381-55ffb85697af"],
-Cell[8300, 240, 532, 13, 132, "MathematicaLanguageCode",ExpressionUUID->"23633827-4a11-4e86-a9b0-98ae60615a74"],
-Cell[8835, 255, 472, 12, 35, "Text",ExpressionUUID->"21020494-ab4d-433a-9f2d-58cc7945dd13"],
+Cell[7863, 230, 168, 3, 40, "Subsubsection",ExpressionUUID->"898d4488-1e54-4415-9d95-141b27120b9a"],
+Cell[8034, 235, 307, 6, 35, "Text",ExpressionUUID->"21b6c1fa-438b-4bf1-9381-55ffb85697af"],
+Cell[8344, 243, 532, 13, 132, "MathematicaLanguageCode",ExpressionUUID->"23633827-4a11-4e86-a9b0-98ae60615a74"],
+Cell[8879, 258, 472, 12, 35, "Text",ExpressionUUID->"21020494-ab4d-433a-9f2d-58cc7945dd13"],
 Cell[CellGroupData[{
-Cell[9332, 271, 446, 10, 94, "MathematicaLanguageCode",ExpressionUUID->"22c82b27-33a3-4174-b511-09258e80cb19"],
-Cell[9781, 283, 3435, 51, 308, "Output",ExpressionUUID->"1f42fc54-01e8-4349-b42e-cb2cc2afe95f"]
+Cell[9376, 274, 441, 9, 94, "MathematicaLanguageCode",ExpressionUUID->"22c82b27-33a3-4174-b511-09258e80cb19"],
+Cell[9820, 285, 3814, 58, 332, "Output",ExpressionUUID->"c68fc275-4e09-4a49-b17f-8260351e588d"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[13683, 349, 164, 3, 40, "Subsubsection",ExpressionUUID->"a3598dae-bdb3-4144-84c3-c25f9635c409"],
+Cell[13850, 354, 501, 11, 58, "Text",ExpressionUUID->"ca13653e-a18e-43b6-a4cb-f398b3b5f985"],
+Cell[14354, 367, 291, 7, 36, "MathematicaLanguageCode",ExpressionUUID->"28e31612-4326-4833-a71b-0858f2f5b30a"],
+Cell[14648, 376, 234, 6, 35, "Text",ExpressionUUID->"3217c35e-123b-4cd7-b0f7-636fea8718c1"],
+Cell[14885, 384, 290, 7, 36, "MathematicaLanguageCode",ExpressionUUID->"62e5dd28-41a5-48be-8ef1-d9f78c3922f8"],
+Cell[15178, 393, 239, 6, 35, "Text",ExpressionUUID->"28fd0d87-2801-4f44-afa9-dcfda89604dd"],
+Cell[15420, 401, 338, 8, 36, "MathematicaLanguageCode",ExpressionUUID->"8ff3bf47-b2f5-4654-872a-79ac028e0ba0"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[15807, 415, 235, 4, 41, "Subsection",ExpressionUUID->"6666a609-2288-4c0b-a0dc-291e94088653"],
+Cell[16045, 421, 692, 17, 58, "Text",ExpressionUUID->"fc58c6b0-1c68-47ab-be27-45e7eaac7ac3"],
+Cell[CellGroupData[{
+Cell[16762, 442, 167, 3, 40, "Subsubsection",ExpressionUUID->"32965651-4fa4-412a-b156-f6e2f0e87840"],
+Cell[CellGroupData[{
+Cell[16954, 449, 341, 7, 36, "MathematicaLanguageCode",ExpressionUUID->"20d3555f-6ecb-45d1-89e8-6670f12822a8"],
+Cell[17298, 458, 479650, 9536, 62, "Output",ExpressionUUID->"9bcc2a7d-0ec2-4674-86e3-f79ebb315d1b"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[496985, 9999, 335, 8, 36, "MathematicaLanguageCode",ExpressionUUID->"33a44a8b-1d92-489a-b708-1fdebab4007c"],
+Cell[497323, 10009, 202, 3, 34, "Output",ExpressionUUID->"737cc4b3-643f-4d46-9602-dd7043c37275"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[497562, 10017, 333, 7, 36, "MathematicaLanguageCode",ExpressionUUID->"208a4f6d-0e11-4450-b915-01cca6877d0e"],
+Cell[497898, 10026, 406844, 8164, 62, "Output",ExpressionUUID->"c3184441-0592-410f-ae7a-b976bc1dc11e"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[904791, 18196, 168, 3, 40, "Subsubsection",ExpressionUUID->"9c1ba502-fb01-4eb5-9a0f-0e0fd1188e85"],
+Cell[CellGroupData[{
+Cell[904984, 18203, 339, 7, 36, "MathematicaLanguageCode",ExpressionUUID->"fc99ec84-a226-4a6a-8a69-f176163b0305"],
+Cell[905326, 18212, 43755, 940, 62, "Output",ExpressionUUID->"d76cc462-0d3b-4a19-be06-cc8090b0ff04"]
+}, Open  ]],
+Cell[949096, 19155, 292, 4, 40, "Text",ExpressionUUID->"f04ca6b2-d35c-46f9-bbf2-09a9c0c94aeb"],
+Cell[CellGroupData[{
+Cell[949413, 19163, 427, 9, 36, "MathematicaLanguageCode",ExpressionUUID->"7137f9c7-8789-4691-b914-ed38de8b4456"],
+Cell[949843, 19174, 45463, 977, 62, "Output",ExpressionUUID->"8faaa17b-d895-4342-a501-6fc518e0b8c8"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[995355, 20157, 214, 4, 40, "Subsubsection",ExpressionUUID->"a14b2804-cd70-456c-b8bb-98c3911d490a"],
+Cell[CellGroupData[{
+Cell[995594, 20165, 890, 17, 132, "MathematicaLanguageCode",ExpressionUUID->"bbe17af2-3142-46e2-b126-308c822a0f0e"],
+Cell[996487, 20184, 45709, 980, 62, "Output",ExpressionUUID->"d9eb1e70-6409-4710-84ec-fe8962af6622"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[1042245, 21170, 169, 3, 40, "Subsubsection",ExpressionUUID->"578119cc-e098-45f7-8538-560760908628"],
+Cell[CellGroupData[{
+Cell[1042439, 21177, 379, 8, 36, "MathematicaLanguageCode",ExpressionUUID->"f6bda01d-9564-41ce-9f6c-e585ae53c03f"],
+Cell[1042821, 21187, 5266, 112, 62, "Output",ExpressionUUID->"db0e3629-4bc5-478e-8646-386f57c2f5d8"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[1048136, 21305, 167, 3, 40, "Subsubsection",ExpressionUUID->"c842ca1c-19c2-40cb-8755-8e7db6d98d37"],
+Cell[CellGroupData[{
+Cell[1048328, 21312, 348, 7, 36, "MathematicaLanguageCode",ExpressionUUID->"2f4aa321-fa37-4c85-bffc-e452acd5056c"],
+Cell[1048679, 21321, 31414, 644, 62, "Output",ExpressionUUID->"0aa2c0c8-adf3-490c-8211-24c9d236ad30"]
 }, Open  ]]
 }, Open  ]]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[13277, 341, 211, 4, 41, "Subsection",ExpressionUUID->"6666a609-2288-4c0b-a0dc-291e94088653"],
-Cell[13491, 347, 692, 17, 58, "Text",ExpressionUUID->"fc58c6b0-1c68-47ab-be27-45e7eaac7ac3"],
+Cell[1080154, 21972, 153, 3, 41, "Subsection",ExpressionUUID->"db3287d2-64af-4a5e-96de-f6538c2bc5b3"],
 Cell[CellGroupData[{
-Cell[14208, 368, 167, 3, 40, "Subsubsection",ExpressionUUID->"32965651-4fa4-412a-b156-f6e2f0e87840"],
+Cell[1080332, 21979, 211, 4, 40, "Subsubsection",ExpressionUUID->"6fa42c3c-34af-4262-8468-dc6c065d611d"],
 Cell[CellGroupData[{
-Cell[14400, 375, 341, 7, 36, "MathematicaLanguageCode",ExpressionUUID->"20d3555f-6ecb-45d1-89e8-6670f12822a8"],
-Cell[14744, 384, 479757, 9541, 62, "Output",ExpressionUUID->"9bcc2a7d-0ec2-4674-86e3-f79ebb315d1b"]
-}, Open  ]],
-Cell[CellGroupData[{
-Cell[494538, 9930, 335, 8, 36, "MathematicaLanguageCode",ExpressionUUID->"33a44a8b-1d92-489a-b708-1fdebab4007c"],
-Cell[494876, 9940, 202, 3, 34, "Output",ExpressionUUID->"737cc4b3-643f-4d46-9602-dd7043c37275"]
-}, Open  ]],
-Cell[CellGroupData[{
-Cell[495115, 9948, 333, 7, 36, "MathematicaLanguageCode",ExpressionUUID->"208a4f6d-0e11-4450-b915-01cca6877d0e"],
-Cell[495451, 9957, 406804, 8162, 62, "Output",ExpressionUUID->"c3184441-0592-410f-ae7a-b976bc1dc11e"]
+Cell[1080568, 21987, 390, 8, 36, "MathematicaLanguageCode",ExpressionUUID->"1fbf910c-b5e2-43d5-ae31-44c90bfddf50"],
+Cell[1080961, 21997, 141836, 2849, 62, "Output",ExpressionUUID->"4ed672c5-c74b-4606-8da0-13bed0fe5a46"]
 }, Open  ]]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[902304, 18125, 168, 3, 40, "Subsubsection",ExpressionUUID->"9c1ba502-fb01-4eb5-9a0f-0e0fd1188e85"],
+Cell[1222846, 24852, 163, 3, 40, "Subsubsection",ExpressionUUID->"e216474b-6dda-422c-b782-329109d73b28"],
 Cell[CellGroupData[{
-Cell[902497, 18132, 339, 7, 36, "MathematicaLanguageCode",ExpressionUUID->"fc99ec84-a226-4a6a-8a69-f176163b0305"],
-Cell[902839, 18141, 43715, 938, 62, "Output",ExpressionUUID->"d76cc462-0d3b-4a19-be06-cc8090b0ff04"]
+Cell[1223034, 24859, 478, 9, 36, "MathematicaLanguageCode",ExpressionUUID->"b840dd74-5680-4418-8d0f-56b808e56998"],
+Cell[1223515, 24870, 98405, 2039, 62, "Output",ExpressionUUID->"8692ef8b-b3e2-442a-91be-9dd66d5ee6b2"]
 }, Open  ]],
-Cell[946569, 19082, 292, 4, 40, "Text",ExpressionUUID->"f04ca6b2-d35c-46f9-bbf2-09a9c0c94aeb"],
+Cell[1321935, 26912, 160, 3, 35, "Text",ExpressionUUID->"1eee8a3b-337d-43a2-ab9d-ba1ab9dcf76c"],
 Cell[CellGroupData[{
-Cell[946886, 19090, 427, 9, 36, "MathematicaLanguageCode",ExpressionUUID->"7137f9c7-8789-4691-b914-ed38de8b4456"],
-Cell[947316, 19101, 45423, 975, 62, "Output",ExpressionUUID->"8faaa17b-d895-4342-a501-6fc518e0b8c8"]
-}, Open  ]]
-}, Open  ]],
-Cell[CellGroupData[{
-Cell[992788, 20082, 214, 4, 40, "Subsubsection",ExpressionUUID->"a14b2804-cd70-456c-b8bb-98c3911d490a"],
-Cell[CellGroupData[{
-Cell[993027, 20090, 890, 17, 132, "MathematicaLanguageCode",ExpressionUUID->"bbe17af2-3142-46e2-b126-308c822a0f0e"],
-Cell[993920, 20109, 45669, 978, 62, "Output",ExpressionUUID->"d9eb1e70-6409-4710-84ec-fe8962af6622"]
-}, Open  ]]
-}, Open  ]],
-Cell[CellGroupData[{
-Cell[1039638, 21093, 169, 3, 40, "Subsubsection",ExpressionUUID->"578119cc-e098-45f7-8538-560760908628"],
-Cell[CellGroupData[{
-Cell[1039832, 21100, 379, 8, 36, "MathematicaLanguageCode",ExpressionUUID->"f6bda01d-9564-41ce-9f6c-e585ae53c03f"],
-Cell[1040214, 21110, 5226, 110, 62, "Output",ExpressionUUID->"db0e3629-4bc5-478e-8646-386f57c2f5d8"]
-}, Open  ]]
-}, Open  ]],
-Cell[CellGroupData[{
-Cell[1045489, 21226, 167, 3, 40, "Subsubsection",ExpressionUUID->"c842ca1c-19c2-40cb-8755-8e7db6d98d37"],
-Cell[CellGroupData[{
-Cell[1045681, 21233, 348, 7, 36, "MathematicaLanguageCode",ExpressionUUID->"2f4aa321-fa37-4c85-bffc-e452acd5056c"],
-Cell[1046032, 21242, 31374, 642, 62, "Output",ExpressionUUID->"0aa2c0c8-adf3-490c-8211-24c9d236ad30"]
+Cell[1322120, 26919, 334, 7, 36, "MathematicaLanguageCode",ExpressionUUID->"c1d3a68e-497a-48b5-ac6a-93a15f0d30e7"],
+Cell[1322457, 26928, 5192, 110, 62, "Output",ExpressionUUID->"2c69ef1e-d4ed-4574-8f32-e29f78a8f8f0"]
 }, Open  ]]
 }, Open  ]]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[1077467, 21891, 153, 3, 41, "Subsection",ExpressionUUID->"db3287d2-64af-4a5e-96de-f6538c2bc5b3"],
+Cell[1327710, 27045, 157, 3, 41, "Subsection",ExpressionUUID->"59cffde2-6166-47fe-9011-8711ff2853e1"],
 Cell[CellGroupData[{
-Cell[1077645, 21898, 211, 4, 40, "Subsubsection",ExpressionUUID->"6fa42c3c-34af-4262-8468-dc6c065d611d"],
+Cell[1327892, 27052, 166, 3, 40, "Subsubsection",ExpressionUUID->"3c1413f7-e3bc-48b1-a854-0f20ba444ad5"],
 Cell[CellGroupData[{
-Cell[1077881, 21906, 390, 8, 36, "MathematicaLanguageCode",ExpressionUUID->"1fbf910c-b5e2-43d5-ae31-44c90bfddf50"],
-Cell[1078274, 21916, 141796, 2847, 62, "Output",ExpressionUUID->"4ed672c5-c74b-4606-8da0-13bed0fe5a46"]
+Cell[1328083, 27059, 722, 13, 151, "MathematicaLanguageCode",ExpressionUUID->"4394fe64-93be-4a40-9295-3508c0796371"],
+Cell[1328808, 27074, 18483, 386, 62, "Output",ExpressionUUID->"f61a8214-94ed-4cdd-ae06-3ec79e9d75de"]
 }, Open  ]]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[1220119, 24769, 163, 3, 40, "Subsubsection",ExpressionUUID->"e216474b-6dda-422c-b782-329109d73b28"],
+Cell[1347340, 27466, 159, 3, 40, "Subsubsection",ExpressionUUID->"a8b101be-e42d-40fd-b8c8-c1199451bdab"],
 Cell[CellGroupData[{
-Cell[1220307, 24776, 478, 9, 36, "MathematicaLanguageCode",ExpressionUUID->"b840dd74-5680-4418-8d0f-56b808e56998"],
-Cell[1220788, 24787, 98365, 2037, 62, "Output",ExpressionUUID->"8692ef8b-b3e2-442a-91be-9dd66d5ee6b2"]
+Cell[1347524, 27473, 573, 11, 132, "MathematicaLanguageCode",ExpressionUUID->"3912a44d-671d-4355-9065-9e22feefcf36"],
+Cell[1348100, 27486, 18416, 384, 62, "Output",ExpressionUUID->"8f098084-4293-4e04-9254-180cba2aa715"]
+}, Open  ]]
 }, Open  ]],
-Cell[1319168, 26827, 160, 3, 35, "Text",ExpressionUUID->"1eee8a3b-337d-43a2-ab9d-ba1ab9dcf76c"],
 Cell[CellGroupData[{
-Cell[1319353, 26834, 334, 7, 36, "MathematicaLanguageCode",ExpressionUUID->"c1d3a68e-497a-48b5-ac6a-93a15f0d30e7"],
-Cell[1319690, 26843, 5152, 108, 62, "Output",ExpressionUUID->"2c69ef1e-d4ed-4574-8f32-e29f78a8f8f0"]
+Cell[1366565, 27876, 164, 3, 40, "Subsubsection",ExpressionUUID->"dcf26a5f-69e4-44c7-b279-d638f23b4d96"],
+Cell[CellGroupData[{
+Cell[1366754, 27883, 483, 9, 113, "MathematicaLanguageCode",ExpressionUUID->"e6c7ac99-d8e1-4601-be69-9c4efce76c05"],
+Cell[1367240, 27894, 5114, 106, 62, "Output",ExpressionUUID->"07e49adf-dbff-4f07-a9c6-8c7cbb6f9128"]
 }, Open  ]]
 }, Open  ]]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[1324903, 26958, 157, 3, 41, "Subsection",ExpressionUUID->"59cffde2-6166-47fe-9011-8711ff2853e1"],
+Cell[1372415, 28007, 160, 3, 41, "Subsection",ExpressionUUID->"c94a03b9-03ae-4212-9da9-da051482f91a"],
+Cell[1372578, 28012, 375, 10, 35, "Text",ExpressionUUID->"d96bcfba-bc8e-4651-a14b-e7eff6daeee6"],
 Cell[CellGroupData[{
-Cell[1325085, 26965, 292, 6, 36, "MathematicaLanguageCode",ExpressionUUID->"1c1718b9-ce42-43d3-b558-137eb5be31fe"],
-Cell[1325380, 26973, 625, 12, 56, "Output",ExpressionUUID->"b522c56b-64f7-43d8-9875-e71777f2629c"]
-}, Open  ]],
-Cell[CellGroupData[{
-Cell[1326042, 26990, 290, 6, 36, "MathematicaLanguageCode",ExpressionUUID->"3912a44d-671d-4355-9065-9e22feefcf36"],
-Cell[1326335, 26998, 687, 13, 77, "Output",ExpressionUUID->"59d8c727-d8de-47dc-9d8f-d2fa9964d393"]
-}, Open  ]],
-Cell[CellGroupData[{
-Cell[1327059, 27016, 294, 6, 36, "MathematicaLanguageCode",ExpressionUUID->"e6c7ac99-d8e1-4601-be69-9c4efce76c05"],
-Cell[1327356, 27024, 305, 7, 34, "Output",ExpressionUUID->"f938a3d7-f3a7-4034-a6aa-7d64198bb9b2"]
-}, Open  ]]
-}, Open  ]],
-Cell[CellGroupData[{
-Cell[1327710, 27037, 160, 3, 41, "Subsection",ExpressionUUID->"c94a03b9-03ae-4212-9da9-da051482f91a"],
-Cell[1327873, 27042, 375, 10, 35, "Text",ExpressionUUID->"d96bcfba-bc8e-4651-a14b-e7eff6daeee6"],
-Cell[CellGroupData[{
-Cell[1328273, 27056, 259, 5, 36, "MathematicaLanguageCode",ExpressionUUID->"ae4dd06d-5698-4aff-8bcf-0ae7d52a3bc6"],
-Cell[1328535, 27063, 2277, 35, 266, "Output",ExpressionUUID->"40325892-5a49-4772-a3b2-153b5c68f675"]
+Cell[1372978, 28026, 259, 5, 36, "MathematicaLanguageCode",ExpressionUUID->"ae4dd06d-5698-4aff-8bcf-0ae7d52a3bc6"],
+Cell[1373240, 28033, 2277, 35, 266, "Output",ExpressionUUID->"40325892-5a49-4772-a3b2-153b5c68f675"]
 }, Open  ]]
 }, Open  ]]
 }, Open  ]]

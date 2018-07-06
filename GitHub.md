@@ -8,7 +8,7 @@ Load the package
 <<BTools`External`
 ```
 
-The main function here is  ```GitHub``` , which is a general purpose wrapper encapsulating everything to do with the  ```GitHub```  API.
+The main function here is  ```GitHub``` , which is a general purpose wrapper encapsulating everything to do with the  [github API](https://developer.github.com/v3/) .
 
 <a id="general-form" style="width:0;height:0;margin:0;padding:0;">&zwnj;</a>
 
@@ -26,9 +26,9 @@ You can also specify a return format. These can be any of
 
 * ```"HTTPResponse"``` — the  [```HTTPResponse```](https://reference.wolfram.com/language/ref/HTTPResponse.html)  returned
 
-* ```"ResultJSON"```  — the result imported as  ```"RawJSON"```
+* ```"ResultJSON"```  — the result imported as  ```"JSON"```
 
-* ```"ImportedResult"```  — the JSON result imported as an  ```Association``` . This is default return format.
+* ```"ImportedResult"```  — the JSON result imported as formatted  ```Association``` . This is default return format.
 
 * ```"ResultObject"```  — the result imported as  ```"ResultObject"```  ( ```Success```  or  ```Failure``` )
 
@@ -62,7 +62,27 @@ GitHub[
 
     (*Out:*)
     
-    {"Actionscript","Ada","Agda","Android","AppEngine","AppceleratorTitanium","ArchLinuxPackages","Autotools","C","C++","CFWheels","CMake","CUDA","CakePHP","ChefCookbook","Clojure","CodeIgniter","CommonLisp","Composer","Concrete5","Coq","CraftCMS","D","DM","Dart","Delphi","Drupal","EPiServer","Eagle","Elisp","Elixir","Elm","Erlang","ExpressionEngine","ExtJs","Fancy","Finale","ForceDotCom","Fortran","FuelPHP","GWT","GitBook","Go","Godot","Gradle","Grails","Haskell","IGORPro","Idris","Java","Jboss","Jekyll","Joomla","Julia","KiCAD","Kohana","Kotlin","LabVIEW","Laravel","Leiningen","LemonStand","Lilypond","Lithium","Lua","Magento","Maven","Mercury","MetaProgrammingSystem","Nim","Node","OCaml","Objective-C","Opa","OracleForms","Packer","Perl","Phalcon","PlayFramework","Plone","Prestashop","Processing","PureScript","Python","Qooxdoo","Qt","R","ROS","Rails","RhodesRhomobile","Ruby","Rust","SCons","Sass","Scala","Scheme","Scrivener","Sdcc","SeamGen","SketchUp","Smalltalk","SugarCRM","Swift","Symfony","SymphonyCMS","TeX","Terraform","Textpattern","TurboGears2","Typo3","Umbraco","Unity","UnrealEngine","VVVV","VisualStudio","Waf","WordPress","Xojo","Yeoman","Yii","ZendFramework","Zephir","gcov","nanoc","opencart","stella"}
+    <|"StatusCode"->200,"Content"->{"Actionscript","Ada","Agda","Android","AppEngine","AppceleratorTitanium","ArchLinuxPackages","Autotools","C","C++","CFWheels","CMake","CUDA","CakePHP","ChefCookbook","Clojure","CodeIgniter","CommonLisp","Composer","Concrete5","Coq","CraftCMS","D","DM","Dart","Delphi","Drupal","EPiServer","Eagle","Elisp","Elixir","Elm","Erlang","ExpressionEngine","ExtJs","Fancy","Finale","ForceDotCom","Fortran","FuelPHP","GWT","GitBook","Go","Godot","Gradle","Grails","Haskell","IGORPro","Idris","Java","Jboss","Jekyll","Joomla","Julia","KiCAD","Kohana","Kotlin","LabVIEW","Laravel","Leiningen","LemonStand","Lilypond","Lithium","Lua","Magento","Maven","Mercury","MetaProgrammingSystem","Nim","Node","OCaml","Objective-C","Opa","OracleForms","Packer","Perl","Phalcon","PlayFramework","Plone","Prestashop","Processing","PureScript","Python","Qooxdoo","Qt","R","ROS","Rails","RhodesRhomobile","Ruby","Rust","SCons","Sass","Scala","Scheme","Scrivener","Sdcc","SeamGen","SketchUp","Smalltalk","SugarCRM","Swift","Symfony","SymphonyCMS","TeX","Terraform","Textpattern","TurboGears2","Typo3","Umbraco","Unity","UnrealEngine","VVVV","VisualStudio","Waf","WordPress","Xojo","Yeoman","Yii","ZendFramework","Zephir","gcov","nanoc","opencart","stella"}|>
+
+### Authorization
+
+The github API uses an  ```"Authorization"```  header for authenticated requests. If you want to use the cached authorization that the built-in methods use you can pass:
+
+```mathematica
+"Authorization"->{Automatic, Automatic}
+```
+
+If you just want to pass your username and be prompted to enter your password pass
+
+```mathematica
+"Authorization"->{username, Automatic}
+```
+
+And finally if you want to pass your username and password directly you can do that with
+
+```mathematica
+"Authorization"->{username, password}
+```
 
 <a id="repositories" style="width:0;height:0;margin:0;padding:0;">&zwnj;</a>
 
@@ -78,7 +98,7 @@ res = GitHub["ListRepositories", "ResultObject"]
 
     (*Out:*)
     
-![github-6037695835538634234](./img/github-6037695835538634234.png)
+![github-4479466270502396487](./img/github-4479466270502396487.png)
 
 ```mathematica
 res["Result"][[1, "FullName"]]
@@ -94,7 +114,7 @@ GitHub["ListRepositories", "kubaPod", "ResultObject"]
 
     (*Out:*)
     
-![github-5334067626686305042](./img/github-5334067626686305042.png)
+![github-8941333856016630695](./img/github-8941333856016630695.png)
 
 ### GetRepository
 
@@ -104,7 +124,7 @@ GitHub["GetRepository", "b3m2a1/BugTracker", "ResultObject"]
 
     (*Out:*)
     
-![github-9190980763160638107](./img/github-9190980763160638107.png)
+![github-756638439692915082](./img/github-756638439692915082.png)
 
 CreateRepository
 
@@ -114,7 +134,7 @@ GitHub["CreateRepository", "test", "ResultObject"]
 
     (*Out:*)
     
-![github-682436408624264792](./img/github-682436408624264792.png)
+![github-4922254358508617453](./img/github-4922254358508617453.png)
 
 ### EditRepository
 
@@ -129,7 +149,7 @@ GitHub["EditRepository",
 
     (*Out:*)
     
-![github-1468544233975050217](./img/github-1468544233975050217.png)
+![github-273489049608989970](./img/github-273489049608989970.png)
 
 ### DeleteRepository
 
@@ -139,7 +159,7 @@ GitHub["DeleteRepository", "test", "ResultObject"]
 
     (*Out:*)
     
-![github-2408365599120327791](./img/github-2408365599120327791.png)
+![github-7772922015420866670](./img/github-7772922015420866670.png)
 
 ### ListContributors
 
@@ -149,7 +169,7 @@ GitHub["ListContributors", "paclets/PacletServer", "ResultObject"]
 
     (*Out:*)
     
-![github-1599169057099386970](./img/github-1599169057099386970.png)
+![github-5705547431485621005](./img/github-5705547431485621005.png)
 
 <a id="forks" style="width:0;height:0;margin:0;padding:0;">&zwnj;</a>
 
@@ -163,7 +183,7 @@ GitHub["ListForks", "paclets/PacletServer", "ResultObject"]
 
     (*Out:*)
     
-![github-4480469892653932006](./img/github-4480469892653932006.png)
+![github-2421180881204356391](./img/github-2421180881204356391.png)
 
 ### CreateFork
 
@@ -173,7 +193,7 @@ GitHub["Fork", "kubaPod/DevTools", "ResultObject"]
 
     (*Out:*)
     
-![github-8331133246728507182](./img/github-8331133246728507182.png)
+![github-2839330886057410087](./img/github-2839330886057410087.png)
 
 Delete the fork:
 
@@ -183,35 +203,56 @@ GitHub["DeleteRepository", "DevTools", "ResultObject"]
 
     (*Out:*)
     
-![github-2408365599120327791](./img/github-2408365599120327791.png)
+![github-7772922015420866670](./img/github-7772922015420866670.png)
 
 <a id="releases" style="width:0;height:0;margin:0;padding:0;">&zwnj;</a>
 
 ## Releases
 
+### CreateRelease
+
 ```mathematica
-GitHub["CreateRelease", "Options"]
+rel =
+  GitHub["CreateRelease", 
+    "b3m2a1/BugTracker",
+    "v1.0.2", 
+    "Name"->"test",
+    "ResultObject"
+    ]
 ```
 
     (*Out:*)
     
-    {"Name"->Automatic,"TargetCommitish"->Automatic,"Description"->Automatic,"Draft"->Automatic,"PreRelease"->Automatic,"Username"->Automatic,"Password"->Automatic}
+![github-5532443887965848](./img/github-5532443887965848.png)
+
+### EditRelease
 
 ```mathematica
-GitHub["EditRelease", "Options"]
+GitHub["EditRelease", 
+  "b3m2a1/BugTracker",
+  rel["ID"],
+  "Description"->"test release",
+  "ResultObject"
+  ]
 ```
 
     (*Out:*)
     
-    {"Name"->Automatic,"TagName"->Automatic,"TargetCommitish"->Automatic,"Description"->Automatic,"Draft"->Automatic,"PreRelease"->Automatic,"Username"->Automatic,"Password"->Automatic}
+![github-2065515071065603828](./img/github-2065515071065603828.png)
+
+### DeleteRelease
 
 ```mathematica
-GitHub["DeleteRelease", "Options"]
+GitHub["DeleteRelease", 
+  "b3m2a1/BugTracker",
+  rel["ID"],
+  "ResultObject"
+  ]
 ```
 
     (*Out:*)
     
-    {"Username"->Automatic,"Password"->Automatic}
+![github-642002299513816924](./img/github-642002299513816924.png)
 
 <a id="full-listing" style="width:0;height:0;margin:0;padding:0;">&zwnj;</a>
 
