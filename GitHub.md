@@ -22,21 +22,21 @@ GitHub["Name", params...]
 
 You can also specify a return format. These can be any of
 
-* ```"HTTPRequest"```  — the  [```HTTPRequest```](https://reference.wolfram.com/language/ref/HTTPRequest.html)  to be passed
+* ```"HTTPRequest"``` — the  [```HTTPRequest```](https://reference.wolfram.com/language/ref/HTTPRequest.html) to be passed
 
-* ```"HTTPResponse"``` — the  [```HTTPResponse```](https://reference.wolfram.com/language/ref/HTTPResponse.html)  returned
+* ```"HTTPResponse"``` — the  [```HTTPResponse```](https://reference.wolfram.com/language/ref/HTTPResponse.html) returned
 
-* ```"ResultJSON"```  — the result imported as  ```"JSON"```
+* ```"ResultJSON"``` — the result imported as  ```"JSON"```
 
-* ```"ImportedResult"```  — the JSON result imported as formatted  ```Association``` . This is default return format.
+* ```"ImportedResult"``` — the JSON result imported as formatted  ```Association``` . This is default return format.
 
-* ```"ResultObject"```  — the result imported as  ```"ResultObject"```  ( ```Success```  or  ```Failure``` )
+* ```"ResultObject"``` — the result imported as  ```"ResultObject"``` ( ```Success``` or  ```Failure``` )
 
 There are also two special parameters that may be requested in place of the  ```params``` :
 
-* ```"Function"```  — the function that constructs the  ```HTTPRequest```
+* ```"Function"``` — the function that constructs the  ```HTTPRequest```
 
-* ```"Options"```  — the  ```Options```  the function takes (generally these correspond to the parameters the API will take)
+* ```"Options"``` — the  ```Options``` the function takes (generally these correspond to the parameters the API will take)
 
 ### Direct API Access
 
@@ -66,7 +66,7 @@ GitHub[
 
 ### Authorization
 
-The github API uses an  ```"Authorization"```  header for authenticated requests. If you want to use the cached authorization that the built-in methods use you can pass:
+The github API uses an  ```"Authorization"``` header for authenticated requests. If you want to use the cached authorization that the built-in methods use you can pass:
 
 ```mathematica
 "Authorization"->{Automatic, Automatic}
@@ -84,11 +84,127 @@ And finally if you want to pass your username and password directly you can do t
 "Authorization"->{username, password}
 ```
 
+<a id="authentication-and-configuration" style="width:0;height:0;margin:0;padding:0;">&zwnj;</a>
+
+## Authentication and Configuration
+
+An attempt is made in the API to make authentication details and configuration details accessible. Here are a the options:
+
+### GetConfig
+
+Gets configuration details (note that default config is different from what you will see here):
+
+```mathematica
+GitHub["GetConfig"]
+```
+
+    (*Out:*)
+    
+    <|"Username"->"b3m2a1","EncodePassword"->False,"UseKeychain"->True,"CachePassword"->True,"LockPasswordCache"->False|>
+
+Here's what each of these parameters does:
+
+* ```"Username"``` — stores the current user (if this is changed it should be done with  ```"SetUsername"``` )
+
+* ```"EncodePassword"``` — whether to encode passwords into a  ```GitHubPath``` object (can be used for push without SSH)
+
+* ```"UseKeychain"``` — whether to use the BTools  ```$Keychain``` object or not (defaults to  ```False``` as the keychain stores permanently)
+
+* ```"CachePassword"``` — whether to store passwords in the session or not
+
+* ```"LockPasswordCache"``` — currently unused, but will be a companion to the  ```"LockPasswordCache"``` method
+
+### SetConfig
+
+```mathematica
+GitHub["SetConfig", "UseKeychain"->False]
+```
+
+    (*Out:*)
+    
+    <|"Username"->"b3m2a1","EncodePassword"->False,"UseKeychain"->False,"CachePassword"->True,"LockPasswordCache"->False|>
+
+```mathematica
+GitHub["SetConfig", {"UseKeychain"->False, "LockPasswordCache"->True}]
+```
+
+    (*Out:*)
+    
+    <|"Username"->"b3m2a1","EncodePassword"->False,"UseKeychain"->False,"CachePassword"->True,"LockPasswordCache"->True|>
+
+### CurrentUser
+
+```mathematica
+GitHub["CurrentUser"]
+```
+
+    (*Out:*)
+    
+    "b3m2a1"
+
+### SetUsername
+
+```mathematica
+GitHub["SetUsername", "test"]
+```
+
+### GetPassword
+
+This will open up a dialog to get the password if it doesn't have it:
+
+```mathematica
+GitHub["GetPassword"]
+```
+
+![github-1874608336607830462](./img/github-1874608336607830462.png)
+
+    (*Out:*)
+    
+    "password"
+
+Any time a new username is provided a new password will be requested
+
+### ClearPassword
+
+Useful because the passwords associated to a username is cached by default
+
+```mathematica
+GitHub["ClearPassword", "asd"]
+```
+
+### SetPassword
+
+```mathematica
+GitHub["SetPassword", "password"]
+```
+
+### GetAuthorizationHeader
+
+This provides the authorization token GitHub requires for the current user
+
+```mathematica
+GitHub["GetAuthorizationHeader"]
+```
+
+    (*Out:*)
+    
+    "Basic dGVzdDpwYXNzd29yZA=="
+
+You can see how the token is constructed:
+
+```mathematica
+Developer`DecodeBase64@"dGVzdDpwYXNzd29yZA=="
+```
+
+    (*Out:*)
+    
+    "test:password"
+
 <a id="repositories" style="width:0;height:0;margin:0;padding:0;">&zwnj;</a>
 
 ## Repositories
 
-There are a number of requests related to repositories.  ```GitHub```  implements everything  [here](https://developer.github.com/v3/repos/)  (and if it's missing something create an issue and it will be added).
+There are a number of requests related to repositories.  ```GitHub``` implements everything  [here](https://developer.github.com/v3/repos/) (and if it's missing something create an issue and it will be added).
 
 ### ListRepositories
 
@@ -223,7 +339,7 @@ rel =
 
     (*Out:*)
     
-![github-5532443887965848](./img/github-5532443887965848.png)
+![github-7778441936909920135](./img/github-7778441936909920135.png)
 
 ### EditRelease
 
@@ -238,7 +354,7 @@ GitHub["EditRelease",
 
     (*Out:*)
     
-![github-2065515071065603828](./img/github-2065515071065603828.png)
+![github-8442215317818773729](./img/github-8442215317818773729.png)
 
 ### DeleteRelease
 
@@ -252,7 +368,7 @@ GitHub["DeleteRelease",
 
     (*Out:*)
     
-![github-642002299513816924](./img/github-642002299513816924.png)
+![github-1444829963234262499](./img/github-1444829963234262499.png)
 
 <a id="full-listing" style="width:0;height:0;margin:0;padding:0;">&zwnj;</a>
 
@@ -266,4 +382,4 @@ BTools`External`Git`$GitHubActions//Keys
 
     (*Out:*)
     
-    {"AddFile","BranchInfo","Clone","Configure","Create","CreateBlob","CreateIssue","CreateIssueComment","CreatePullRequest","CreateReadme","CreateReference","CreateRelease","CreateRepository","CreateTag","CurrentUser","Delete","DeleteFile","DeleteIssueComment","DeleteReference","DeleteRelease","DeleteReleaseAsset","DeleteRepository","Deployments","Edit","EditFile","EditIssue","EditIssueComment","EditRelease","EditReleaseAsset","EditRepository","Fork","GetAllReferences","GetBlob","GetCommit","GetDirectory","GetFile","GetFileSHA","GetIssue","GetReadme","GetReference","GetRelease","GetReleaseAsset","GetRepository","GetTag","GetTree","ListBranches","ListContributors","ListForks","ListIssueComments","ListIssues","ListMyRepositories","ListPullRequests","ListReleaseAssets","ListRepositories","ListUserIssues","Merge","Path","PathQ","PullRequestInfo","Push","RawPath","RawURL","Releases","RepoQ","Repositories","SVNPath","SVNURL","UpdateReference","UploadReleaseAsset","URL"}
+    {"AddFile","BranchInfo","ClearPassword","Clone","Configure","Create","CreateBlob","CreateIssue","CreateIssueComment","CreatePullRequest","CreateReadme","CreateReference","CreateRelease","CreateRepository","CreateTag","CurrentUser","Delete","DeleteFile","DeleteIssueComment","DeleteReference","DeleteRelease","DeleteReleaseAsset","DeleteRepository","Deployments","Edit","EditFile","EditIssue","EditIssueComment","EditRelease","EditReleaseAsset","EditRepository","Fork","GetAllReferences","GetAuthorizationHeader","GetBlob","GetCommit","GetConfig","GetDirectory","GetFile","GetFileSHA","GetIssue","GetPassword","GetReadme","GetReference","GetRelease","GetReleaseAsset","GetRepository","GetTag","GetTree","ListBranches","ListContributors","ListForks","ListIssueComments","ListIssues","ListMyRepositories","ListPullRequests","ListReleaseAssets","ListRepositories","ListUserIssues","Merge","Path","PathQ","PullRequestInfo","Push","RawPath","RawURL","Releases","RepoQ","Repositories","SetConfig","SetPassword","SetUsername","SVNPath","SVNURL","UpdateReference","UploadReleaseAsset","URL"}
